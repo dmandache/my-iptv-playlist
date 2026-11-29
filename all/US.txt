@@ -42,9 +42,9 @@ ABC KGUN-TV
 ABC KITV
 ABC KIVI-TV
 ABC KMGH-TV
-ABC KOAT-TV
 ABC KRGV-TV
 ABC KSTP-TV
+ABC KTRK-TV
 ABC KXXV
 ABC News Live 1
 ABC News Live 10
@@ -57,22 +57,14 @@ ABC News Live 7
 ABC News Live 8
 ABC News Live 9
 ABC WBAY-TV
-ABC WBBJ-TV
 ABC WBRZ-TV
 ABC WCPO-TV
 ABC WDIO-DT
 ABC WEWS-TV
 ABC WFTV
-ABC WISN-TV
-ABC WJLA-TV
-ABC WLOS
 ABC WMAR-TV
-ABC WMUR-TV
-ABC WPDE-TV
 ABC WSB-TV
 ABC WSOC-TV
-ABC WSYX
-ABC WTNH
 ABC WTVQ-DT
 ABC WTXL-TV
 ABC WWAY
@@ -99,13 +91,13 @@ AccuWeather NOW
 ACE Country Radio KPVM-LD
 Ace TV
 Ace TV KCKS-LD
+ACL Cornhole TV
 ACTV (United States)
 Adrenalina Pura TV
 Adult Swim West
 AfroLandTV
 AFTV
 AFV
-AFV Espanol
 Akaku 53
 Akaku 54
 Akaku 55
@@ -134,6 +126,7 @@ Amazing Facts TV
 AMC (United States)
 AMC en Espanol
 AMC Thrillers
+America TeVe
 America's Next Top Model
 America's Test Kitchen
 America's Voice
@@ -285,7 +278,6 @@ CBN Family
 CBN News
 CBS en espanol
 CBS KBZK
-CBS KCCI
 CBS KIRO-TV
 CBS KMOV
 CBS KMTV-TV
@@ -293,7 +285,6 @@ CBS KOLD-TV
 CBS KPAX-TV
 CBS KRTV
 CBS KTVQ
-CBS KUTV
 CBS KWTV-DT
 CBS KZTV
 CBS News 24/7
@@ -319,13 +310,10 @@ CBS WDEF-TV
 CBS WFSB
 CBS WHIO-TV
 CBS WJAX-TV
-CBS WKRC-TV
 CBS WKYT-TV
-CBS WPEC
 CBS WTKR
 CBS WTVR-TV
 CBS WVLT-TV
-CBS WWMT
 CC-TV
 CCX1
 Celebrity Name Game
@@ -390,7 +378,6 @@ CMC-USA Country Music Channel
 CMT
 CMT Equal Play
 CMTV
-CNBC
 CNN
 CNN en Espanol
 CNN Headlines
@@ -491,7 +478,7 @@ Dry Bar Comedy+
 Duck Hunting TV
 Dungeon TV
 Dynasty
-E! (United States) East
+E! East
 E! Keeping Up
 Ebony TV by Lionsgate
 EBS Cinema
@@ -533,10 +520,12 @@ Fierro a Fondo TV
 FIFA+ United States
 FilAmTV Network
 FilmRise Forensic Files
+FINTECH.TV
 FITE 24/7
 Flicks of Fury
 Flowers TV USA
 FMH Kids
+FMH Movies
 FNX
 FNX KVCR-DT
 Food Network (United States)
@@ -545,9 +534,7 @@ Forever Kids
 Fox (United States) KBSI
 Fox (United States) KCPQ
 Fox (United States) KDFW
-Fox (United States) KMPH-TV
 Fox (United States) KMSP-TV
-Fox (United States) KOKH-TV
 Fox (United States) KRIV
 Fox (United States) KSAZ-TV
 Fox (United States) KSTU
@@ -556,8 +543,8 @@ Fox (United States) KTTV
 Fox (United States) KVVU-TV
 Fox (United States) WAGA-TV
 Fox (United States) WALA-TV
-Fox (United States) WBFF
 Fox (United States) WBRC
+Fox (United States) WDRB
 Fox (United States) West
 Fox (United States) WFTX-TV
 Fox (United States) WFXT
@@ -587,6 +574,7 @@ Fox Weather WFLD
 Fox Weather WOFL
 Free Speech TV
 Freebie TV
+Freeform
 FrightFlix
 FTF Sports
 Fubo Sports Network
@@ -776,7 +764,6 @@ Leominster TV Public
 Lex TV
 LGTV
 Lifetime
-Lifetime Movies
 LifevisionTV
 Lindell TV
 Little Guyana TV
@@ -810,6 +797,7 @@ Love Thy Neighbor
 LoveWorld USA
 Lucas & Friends
 Lucky Dog
+Maawj TV
 Mad Dog and Merrill
 Made In Hollywood
 MagellanTV Now
@@ -855,11 +843,9 @@ Mission Impossible
 Mission TV
 Misterios sin resolver
 MLB
-MLB Strike Zone
 MMA TV
 MNT KCTV
 MNT KPTV
-MNT WCIV
 MNT WFLD
 MNT WOIO
 Mohabat TV (United States)
@@ -878,7 +864,6 @@ Mr Bean Animated
 MRVTV Channel 44
 MRVTV Channel 45
 MS NOW
-MSG
 MST3K
 MSTV
 MTC
@@ -889,7 +874,6 @@ MTV Flow Latino
 MTV Live
 MTV Pluto TV
 MTV Spankin' New
-MTV2
 Muslim Network TV
 MyDestination.TV
 Mystery Science Theater 3000
@@ -903,8 +887,6 @@ Natick Education Channel
 Natick Government Channel
 Natick Public Access Channel
 National Geographic (United States)
-National Geographic (United States) HD East
-National Geographic Wild (United States) HD East
 NBA TV
 NBC
 NBC Comedy Vault
@@ -912,36 +894,27 @@ NBC KJRH-TV
 NBC KNTV
 NBC KOAA-TV
 NBC KRIS-TV
-NBC KSBW
 NBC KSBY
 NBC KSHB-TV
-NBC KSNV
 NBC KTVH-DT
 NBC KXAS-TV
 NBC LX Home
 NBC News NOW
 NBC Sports NOW
-NBC WBAL-TV
 NBC WBTS-CD
 NBC West
-NBC WGAL
 NBC WGBA-TV
 NBC WHEC-TV
-NBC WJAC-TV
 NBC WJAR
 NBC WKYC
-NBC WLIO
 NBC WMAQ-TV
 NBC WMC-TV
 NBC WMGT-TV
 NBC WNYT
-NBC WOAI-TV
 NBC WPTV-TV
 NBC WPXI
-NBC WRDE-LD
 NBC WSMV-TV
 NBC WTMJ-TV
-NBC WTOV-TV
 NBC WTVJ
 NBC WVIT
 NBCLX
@@ -1144,6 +1117,7 @@ RCTV (United States)
 RCTV3
 Real America's Voice
 Real America's Voice KPVM-LD
+Real Life Network
 Real Wild
 Recipe.TV
 Red Apple 21
@@ -1152,6 +1126,7 @@ RedADvenir TV KSCE
 Reelz
 Reelz Famous & Infamous
 Retro TV
+Retro vision TV
 RetroCrush
 Reuters TV
 Rev and Roll
@@ -1238,6 +1213,7 @@ SPEEDVISION
 Spike Outdoors
 Spike Pluto TV
 Spirit TV
+Sports First TV
 SportsGrid
 SPTV
 St Lucie Public Schools
@@ -1248,7 +1224,6 @@ Star Trek US
 Star Trek: Deep Space Nine
 Star Trek: The Next Generation
 Star Trek: Voyager
-Starz Cinema
 Starz Comedy
 Starz Encore Spanish
 Starz Kids & Family
@@ -1295,12 +1270,7 @@ Tele Pam
 TeleMIX
 Telemundo Al Dia
 Telemundo Corpus Christi
-Telemundo East
-Telemundo KNSD
 Telemundo Telenovelas Clasicas
-Telemundo WCAU
-Telemundo West
-Telemundo WTMO-CD
 Temecula TV
 Tempe 11
 Tennis Channel
@@ -1322,9 +1292,7 @@ The Chat Show Channel
 The City of Marina
 The Conners
 The Country Network
-The CW KTNV-TV
 The CW KWCH-DT
-The CW WAVE
 The CW WWBT
 The Design Network
 The Doctors
@@ -1381,7 +1349,6 @@ Tough Jobs
 Transformers TV
 Tribeca Channel
 True Crime Network
-True Crime Network WCVB-TV
 True Crime Now
 True History
 truTV
@@ -1482,7 +1449,6 @@ VSiN
 W14DK-D 14.1
 W14DK-D 14.2
 WACX 55.1
-Wanted: Dead or Alive
 WATC-DT 57.1
 WATC-DT 57.2
 Watch it KID!
@@ -1530,13 +1496,6 @@ WVCU-LP
 WVVH-CD 18.1
 WWON-TV Channel 48
 XFC TV
-XITE 90's Throwback
-XITE Classic Country
-XITE Just Chill
-XITE Nuevo Latino
-XITE Reggae Vibes
-XITE Rock x Metal
-XITE Siempre Latino
 Xplore TV
 Yahoo! Finance
 Yes Network

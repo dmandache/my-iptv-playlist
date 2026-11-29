@@ -2,6 +2,9 @@
 # One channel name per line. Lines starting with # are ignored.
 # Remove channels you do not want to keep.
 101tv Antequera
+101tv Cadiz
+101tv Malaga
+101tv Sevilla
 12tv
 24 Horas
 24 Horas Canarias
@@ -21,6 +24,7 @@
 7TV Sevilla
 8 La Marina TV
 9 la Loma TV
+A Nove TV
 A Punt
 Activa TV
 Actualidad 360
@@ -33,8 +37,10 @@ Anime Vision
 Anime Vision Classics
 Arabi TV
 Archivos Forenses
+Atlantico Television
 Atreseries
 AXN (Spain)
+AXN White (United States) (576i)
 Az Corazon
 Bailen TV
 BBC Drama
@@ -45,6 +51,7 @@ Boing (Spain)
 Bom Cine
 Bon Dia TV
 BTL TV (Netherlands)
+BurrianaTeVe
 Cadena Elite
 Canal 10 Emporda
 Canal 2000
@@ -68,6 +75,7 @@ Canal Sur Noticias
 Canal Taronja Comarques Centrals
 Canal Taronja Osona i Moianes
 Canal Terrassa
+CanalCosta
 Cancionero TV
 Cazador de Homicidas
 Cetelmon TV
@@ -78,6 +86,7 @@ Clan
 CMM TV
 Comedia a lo bestia de Pluto TV
 Comedy Central (Spain)
+Condavision
 Congreso de los Diputados 1
 Congreso de los Diputados 2
 Congreso de los Diputados 3
@@ -117,11 +126,12 @@ ETB2 On
 etv
 Eurosport 1 Spain
 Eurosport 2 Spain
-EWTN (United States) Spain & Latin America
 EWTN Espana
 FIFA+ Spain
 France 24 Spanish
+Fuengirola TV
 Fuerteventura TV
+Galicia TV America
 Galicia TV Europa
 Goiena Eus
 Guada TV
@@ -158,6 +168,7 @@ Medium (Germany)
 Mega (Spain)
 Mi Extrana Obsesion
 Mijas 3.40TV
+Mirame TV
 Molahits TV
 Mr Bean Animated ES
 MTV Embarazada a los 16
@@ -242,10 +253,12 @@ Solidaria TV
 South Park Version Original
 SpektraTV
 Squirrel
+Squirrel 2
 Sundance TV (Spain)
 SX3
 Taroteame
 TBN Espana
+TEF
 Tele 7
 Tele Elx
 Tele Safor
@@ -253,12 +266,14 @@ TeleBilbao
 Teledeporte
 Teleganes
 Telemadrid
+Teleonuba
 TeleRibera
 TeleVigo
 Television Aranda
 Television Canaria
 Television Consciente
 Television de San Vicente
+Tenerife Plus TV
 The Pet Collective Spain
 Tito TV
 Todo Novelas
@@ -270,9 +285,14 @@ TV L'Hospitalet
 TV Sabadell-Valles
 TV3 (Spain)
 TV3CAT
+TV4 La Vall
 TVA (Spain)
 TVE Internacional Europe
 TVE Star
+TVG Cativos
+TVG Mira Radio Galega
+TVG Mocinos
+TVG Pequerrechos
 TVG2
 TVM Cordoba
 TVO Jesus
@@ -285,6 +305,7 @@ Univers TV
 Urola Telebista
 Vaya semanita
 Ventdelnord TV
+Vinx TV
 Vision 6 TV
 VOTV
 WaterBear

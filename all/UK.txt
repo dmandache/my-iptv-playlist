@@ -82,7 +82,7 @@ Cagney & Lacey
 Canaf54 TV
 CBBC
 CBeebies (United Kingdom)
-Channel 4
+Channel 4 (United Kingdom)
 Channel 5 (United Kingdom)
 Channel S (United Kingdom)
 Clubbing TV UK
@@ -145,6 +145,7 @@ Judge Judy (Germany)
 Kalsan TV
 Kanal Jadid
 Kanshi TV
+KN Music TV
 KTO
 Latest TV
 LoveWorld UK
@@ -176,7 +177,6 @@ MyTime Movie Network (United Kingdom)
 National Geographic (United Kingdom)
 NatureTime UK
 NBC News NOW
-Nickelodeon (United Kingdom)
 Nolly Africa
 Noor TV (United Kingdom)
 Nosey UK
@@ -239,10 +239,10 @@ Sky Sports F1
 Sky Sports News
 Sky Sports NFL
 So... Real UK
-Spark TV
-Star Bharat (United Kingdom)
+Spark TV (United Kingdom)
+Star Bharat
 Star Vijay UK
-StarPlus (United Kingdom)
+StarPlus
 Strongman UK
 Takbeer TV
 Talking Pictures TV
@@ -290,6 +290,5 @@ WaterBear
 Wild at Heart
 Wonder
 World Poker Tour UK
-XITE Hits UK
 YAAAS!
 Zee One
