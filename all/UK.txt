@@ -2,7 +2,6 @@
 # One channel name per line. Lines starting with # are ignored.
 # Remove channels you do not want to keep.
 5 Cops
-5USA
 Aaj Tak
 Aastha International
 Aastha UK
@@ -15,7 +14,6 @@ Al Hiwar TV
 Alb UK TV
 Anand TV (United Kingdom)
 Andromeda UK
-Animal Planet (United Kingdom)
 Anthony Bourdain: Parts Unknown
 ATN Bangla UK
 Auction Hunters (Germany) GB
@@ -83,7 +81,6 @@ Canaf54 TV
 CBBC
 CBeebies (United Kingdom)
 Channel 4 (United Kingdom)
-Channel 5 (United Kingdom)
 Channel S (United Kingdom)
 Clubbing TV UK
 CNBC UK
@@ -92,15 +89,10 @@ DAZN Combat
 Deadly Women
 Deen TV
 Der TV
-Discovery Channel (United Kingdom)
-Discovery History
-Discovery Science Europe UK
-Discovery Turbo (United Kingdom)
 Dog the Bounty Hunter UK
 Dog Whisperer
 Duck Dynasty
 Dunya News UK
-E4
 Eman Channel
 English Club TV (576i)
 ENT Channel
@@ -131,7 +123,6 @@ Hellenic TV
 Highway to Heaven
 Hobby Maker
 Homes Under Hammer
-Homicide Hunter
 Horse & Country TV
 IBC Bakthi
 IBC Tamil
@@ -156,8 +147,6 @@ McLeod's Daughters
 Miracle TV
 Moonbug Kids
 More TV Crime
-More TV Sci-fi
-More4
 Most Haunted
 MovieSphere UK
 Mr Bean Animated
@@ -174,7 +163,6 @@ MUTV
 Mystery TV
 Mythbusters
 MyTime Movie Network (United Kingdom)
-National Geographic (United Kingdom)
 NatureTime UK
 NBC News NOW
 Nolly Africa
@@ -212,18 +200,11 @@ Pluto TV Space (Germany) GB
 Pluto TV Tough Jobs
 Pop
 Pop Up
-Quest
 QVC (United Kingdom)
 QVC Beauty
 QVC Extra
 QVC Style (United Kingdom)
 Qwest TV Jazz & Beyond
-Rakuten TV Action Movies UK
-Rakuten TV Comedy Movies UK
-Rakuten TV Drama Movies UK
-Rakuten TV Family Movies UK
-Rakuten TV Top Movies UK
-Really
 Red Bull TV UK
 RugbyPass TV
 S4C
@@ -231,12 +212,12 @@ Sabrina The Teenage Witch
 Safeer TV
 Sangat TV
 Sanskar UK
-Scorpion (Germany)
 Sensing Murder
 Sheffield Live TV
 Sky News Weather
 Sky Sports F1
-Sky Sports News
+Sky Sports Football
+Sky Sports News (United Kingdom)
 Sky Sports NFL
 So... Real UK
 Spark TV (United Kingdom)
@@ -251,7 +232,6 @@ TalkTV
 Tastemade UK
 TBN UK
 Teletubbies
-Terra Mater WILD English
 That's 70s
 That's 80s
 That's TV
@@ -259,14 +239,9 @@ The Chat Show Channel
 The Graham Norton Show
 The Nanny
 The Pet Collective UK
-The Yellow Couch with Jeremy Lynch
 Tiny Pop
 Tiny Pop +1
 TJC
-TNT Sports 1
-TNT Sports 2
-TNT Sports 3
-TNT Sports 4
 Together TV
 Top Gear
 Totalmusic
@@ -287,8 +262,8 @@ Utsav Bharat
 Utsav Plus
 Vantage Music UK
 WaterBear
+wedotv Movies UK
 Wild at Heart
 Wonder
 World Poker Tour UK
-YAAAS!
 Zee One

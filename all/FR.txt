@@ -1,7 +1,6 @@
 # Keep list for FR
 # One channel name per line. Lines starting with # are ignored.
 # Remove channels you do not want to keep.
-13eme Rue
 20 Minutes TV
 6ter
 AB1
@@ -10,12 +9,14 @@ ADN TV+
 Africa 24
 Africa 24 English
 Africa 24 Sport
+Air Connect TV
 Alerte a Malibu
 Alpe d'Huez TV
 Animaux
 Antenne Reunion
 arte (France)
 Automoto la chaine
+beIN Sports 1 France
 BFM Alsace
 BFM Business
 BFM Cote d'Azur
@@ -37,7 +38,6 @@ C Star
 Caillou
 Canal J
 Canal+
-Canal+ Sport
 Cannes Lerins TV
 Chasse & Peche
 Cine 666 by Pluto TV

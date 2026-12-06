@@ -6,7 +6,7 @@
 101tv Malaga
 101tv Sevilla
 12tv
-24 Horas
+24 Horas (Spain)
 24 Horas Canarias
 24 Horas Catalunya
 28 kanala
@@ -30,16 +30,16 @@ Activa TV
 Actualidad 360
 Alacanti TV
 Alcarria TV
+Almeria 24h TV
 Ana y los 7
 Andromeda
 Angel TV Spanish
 Anime Vision
 Anime Vision Classics
+Antena 3 Internacional
 Arabi TV
 Archivos Forenses
 Atlantico Television
-Atreseries
-AXN (Spain)
 AXN White (United States) (576i)
 Az Corazon
 Bailen TV
@@ -62,8 +62,10 @@ Canal 4 Mancha Centro
 Canal 45
 Canal 56
 Canal 7 TeleValencia
+Canal Coin TV
 Canal Diocesano
 Canal Donana
+Canal Extremadura
 Canal Luz Television
 Canal Malaga RTV
 Canal Parlamento
@@ -77,7 +79,6 @@ Canal Taronja Osona i Moianes
 Canal Terrassa
 CanalCosta
 Cancionero TV
-Cazador de Homicidas
 Cetelmon TV
 Cine Friki
 Cine Western (Spain)
@@ -85,7 +86,6 @@ Ciudades del Ocio TV
 Clan
 CMM TV
 Comedia a lo bestia de Pluto TV
-Comedy Central (Spain)
 Condavision
 Congreso de los Diputados 1
 Congreso de los Diputados 2
@@ -138,7 +138,7 @@ Guada TV
 Hamaika Telebista
 Historia
 Historia Y Vida
-HOLA! Play
+Huelva Conecta TV
 Imas TV
 Interalmeria TV
 Intercomarcal TV
@@ -166,13 +166,11 @@ Maestrat TV
 Mataro Televisio
 Medium (Germany)
 Mega (Spain)
-Mi Extrana Obsesion
 Mijas 3.40TV
 Mirame TV
 Molahits TV
 Mr Bean Animated ES
 MTV Embarazada a los 16
-MTV Geordies
 MTV Jerseys
 MTV Originals
 MTV Verguenza ajena
@@ -181,7 +179,6 @@ MyTime Movie Network (Spain)
 NatureTime
 NatureTime ES
 Negocios TV
-Nickelodeon (Spain)
 Nortevision
 Nova (Spain)
 Olympic Channel
@@ -230,11 +227,6 @@ Radio 3
 Radio Bocairent TV
 Radio Carnaval TV
 Radio Television Marbella
-Rakuten TV Action Movies
-Rakuten TV Comedy Movies
-Rakuten TV Drama Movies
-Rakuten TV Family Movies
-Rakuten TV Top Movies
 Real Madrid TV
 Real Madrid TV English
 Red Bull TV ES
@@ -245,6 +237,7 @@ RT en Espanol
 RTV Manilva
 RTV Vida
 RTVC Cardedeu
+Sal Television
 SensaCine TV x Pluto
 Sevilla FC TV
 Sin tetas no hay paraiso
@@ -277,7 +270,9 @@ Tenerife Plus TV
 The Pet Collective Spain
 Tito TV
 Todo Novelas
+Torrevision
 Trece (Spain)
+Tuya La Janda Television
 TV BRICS Spanish
 TV Costa Brava
 TV Girona

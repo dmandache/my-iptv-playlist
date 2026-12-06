@@ -6,6 +6,7 @@ Acasa
 Acasa Gold
 Acces Direct
 Agro TV (Romania)
+Alba Carolina TV
 Aleph Business
 Aleph News
 Alfa Omega TV
@@ -21,6 +22,7 @@ Antena Monden
 Antena Stars HD (1080i)
 AntenaPlay Events
 AntenaSport
+Ardeal TV
 Arges TV
 AS TV (Romania)
 Atomic Academy TV
@@ -45,6 +47,7 @@ Cartoonito CEE Romania (576i)
 Chefi la cutite
 Chefi.ro
 Chefi.ro HD (1080i)
+CineMaraton
 Cinemaraton Plus (1080i)
 Cinemax (Czech Republic) Romania (576i)
 Cinemax 2 Central Europe
@@ -55,13 +58,16 @@ Columna TV
 Comedy Central (Romania) (576i)
 Comedy Play (576i)
 Credo TV
+Crime + Investigation (Romania)
 DeParinti.ro
 Digi 24
+Digi Animal World
+Digi Life
 Digi Sport 1 (576i)
 Digi Sport 2 (576i)
 Digi Sport 3 (576i)
 Digi Sport 4 (576i)
-Disco Mix (576i)
+Digi World (576i)
 Discovery Channel (Romania) (576i)
 Disney Channel (Bulgaria) (576i)
 Disney Channel (Romania) (576i)
@@ -80,12 +86,13 @@ Favorit TV2 (1080i)
 Film Cafe Romania (576i)
 Film Now (576i)
 FILMBOX+ Comedy Romania
-FILMBOX+ Emotion Romania
 FILMBOX+ Hits Romania
 FILMBOX+ Love & Crime Romania
 FILMBOX+ One Romania
+Food Network (Romania) (576i)
 Formula 1 AntenaPlay
 Formula 2 AntenaPlay
+Gorj TV
 H!t Music Channel (Romania) (576i)
 Happy Channel HD (1080i)
 HBO (Romania) (576i)
@@ -132,7 +139,9 @@ MISA TV Czech (576i)
 MISA TV English (576i)
 MISA TV Hungarian (576i)
 Moldova TV
-Mooz Dance HD (1080i)
+Mooz Dance
+Mooz Hits
+Mooz Ro!
 Motorvision+
 Muscel TV
 Music Channel SD (576i)
@@ -154,6 +163,7 @@ Nova TV Brasov
 Observator News
 Orizont TV (576i)
 Party Mix
+Prima Comedy
 Prima News
 Prima PPV 3
 Prima Sport 1
@@ -165,7 +175,7 @@ Prima Sport PPV 1
 Prima Sport PPV 2
 Prima TV (Romania)
 Pro Arena
-Pro Cinema
+Pro Cinema (576i)
 PRO TV
 PRO TV International
 PROFI 24 TV
@@ -176,7 +186,7 @@ Radio Chisinau
 Radio Fx Net
 Radio Romania 3Net
 Radio Romania Antena Satelor
-Radio Romania Iasi (576i)
+Radio Romania Iasi
 Radio Romania Oltenia-Craiova
 Radio Romania Resita
 Radio Romania Targu Mures
@@ -185,14 +195,17 @@ Rapsodia TV
 Realitatea Plus
 Realitatea Sportiva
 Realitatea Star (576i)
+RepublikaNews TV
 Rock TV (Romania)
+Roman TV
 Romania TV
 Romantic FM (576i)
 ROTV Valencia
 RTN Chicago
+Salajeanul INFO
 Sangeorz TV
 Sens TV (576i)
-Shop On TV (576i)
+Shop On TV
 SkyShowtime 1
 SkyShowtime 2
 Slager TV
@@ -244,9 +257,8 @@ Viasat Epic Drama Romania (576i)
 Viasat Explore (Romania)
 Viasat History (Romania) (576i)
 Viasat Kino (Romania) (576i)
-Viasat Kino (Ukraine) Romania
 Viasat Nature (Romania) (576i)
-Voyo Events (576i)
+Voyo Events
 Voyo Sport 1
 Warner TV (Romania) (576i)
 Zece TV

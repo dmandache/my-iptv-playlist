@@ -94,7 +94,23 @@ Ace TV KCKS-LD
 ACL Cornhole TV
 ACTV (United States)
 Adrenalina Pura TV
+Adult Swim
+Adult Swim Aqua Teen Hunger Force
+Adult Swim Black Jesus
+Adult Swim Channel 5
+Adult Swim Dream Corp LLC
+Adult Swim Infomercials
+Adult Swim Last Stream On The Left
+Adult Swim Metalocalypse
+Adult Swim Off The Air
+Adult Swim Primal
+Adult Swim Rick and Morty
+Adult Swim Robot Chicken
+Adult Swim Samurai Jack
+Adult Swim The Eric Andre Show
+Adult Swim The Venture Bros
 Adult Swim West
+Adult Swim Your Pretty Face Is Going To Hell
 AfroLandTV
 AFTV
 AFV
@@ -123,7 +139,6 @@ Almagd TV Middle East
 Almagd TV North America
 Always Funny Videos
 Amazing Facts TV
-AMC (United States)
 AMC en Espanol
 AMC Thrillers
 America TeVe
@@ -189,7 +204,6 @@ BBC Drama US
 BBC Earth US
 BBC Food
 BBC Home & Garden
-BBC Kids
 Beach TV Florida & Alabama
 Beach TV Key West & Florida Keys
 Beach TV Myrtle Beach & The Grand Strand
@@ -270,6 +284,7 @@ Capital City Connection Montgomery
 Car Chase
 Cars.TV
 Cartoon Network (United States)
+Cartoon Network (United States) HD East
 Cartoon Network (United States) West
 Catholic Faith Network
 Catholic TV
@@ -384,6 +399,7 @@ CNN Headlines
 CNN Originals
 Cold Case Files
 Collier TV
+Comedy Central (United States)
 Comedy Central Animation
 Comedy Central en Espanol
 Comedy Central Pluto TV
@@ -408,7 +424,7 @@ CreaTV Channel 15
 CreaTV Channel 27
 CreaTV Channel 28
 CreaTV Channel 30
-Crime + Investigation
+Crime + Investigation (United States)
 Crime 360
 Crimenes Imperfectos
 Crunchyroll
@@ -461,7 +477,6 @@ Discovery Channel (United States)
 Discovery Turbo (United States)
 Disney Channel (United States)
 Disney Junior (United States)
-Disney XD (United States)
 District of Columbia Network
 Diya TV
 DKN
@@ -470,7 +485,6 @@ Documentary+
 Docurama
 Dog the Bounty Hunter
 Don't Tell The Bride
-Doraemon
 Dove Channel
 Dr. Gene Scott
 DraftKings Network
@@ -493,7 +507,7 @@ ES.TV
 Escambia County TV
 ESNE TV
 ESPN (United States)
-ESPN 2 (United States)
+ESPN 2
 ESPN Deportes
 ESPNU
 Estrella Games
@@ -573,6 +587,7 @@ Fox Weather KTVU
 Fox Weather WFLD
 Fox Weather WOFL
 Free Speech TV
+Free Stuff
 Freebie TV
 Freeform
 FrightFlix
@@ -789,6 +804,7 @@ Logos TV (United States)
 Logos TV English
 Logos TV Kids
 Lone Star
+Lost Cartoon Treasures
 Love & Hip Hop
 Love Nature en Espanol
 Love Pets
@@ -1109,9 +1125,11 @@ Radio Tele Sentinel
 Radio Tele Wisdom
 Radio y Television Marti
 RadioMensaje TV
+Rahe Nejat TV
 Rai World Premium
 Rainbow Ruby
 Rally TV
+RAV Espanol
 Rawhide
 RCTV (United States)
 RCTV3
@@ -1143,8 +1161,6 @@ Right Now TV
 Roar
 Roar KCWX
 Roar KOKI-TV
-Roar WKEF
-Roar WSBT-TV
 Roar WTVF
 Rocky Hill Channel 16
 RT en Espanol
@@ -1276,7 +1292,6 @@ Tempe 11
 Tennis Channel
 Tennis Channel +2
 Tennis Channel 2
-Terra Mater WILD English
 Teve Vida Network
 TG Junior
 The Addams Family
@@ -1336,9 +1351,9 @@ TMZ
 TNT (United States)
 TNT (United States) West
 TNT International
-TNT Sports 4
 TODAY All Day
 Tom And Jerry
+Toon Time
 Toonami Aftermath
 Toonami Aftermath West
 ToonGoggles
@@ -1346,7 +1361,6 @@ Top Stories by Newsy
 Tosh.0
 Totally Turtles
 Tough Jobs
-Transformers TV
 Tribeca Channel
 True Crime Network
 True Crime Now
