@@ -81,10 +81,6 @@
     <url>http://www.tv.blue.ch</url>
     <display-name lang="de">BBC Four</display-name>
   </channel>
-  <channel id="20MinutesTV.fr@SD">
-    <url>http://www.tv.sfr.fr</url>
-    <display-name lang="fr">20 Minutes TV</display-name>
-  </channel>
   <channel id="NOVO19.fr@HD">
     <url>http://www.tv.sfr.fr</url>
     <display-name lang="fr">NOVO19</display-name>
@@ -445,11 +441,6 @@
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4541.png" />
     <url>http://www.sky.com</url>
     <display-name lang="en">NOW 80s</display-name>
-  </channel>
-  <channel id="ThatsTV.uk@SD">
-    <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1017.png" />
-    <url>http://www.sky.com</url>
-    <display-name lang="en">Thats TV</display-name>
   </channel>
   <channel id="Now70s.uk@SD">
     <icon src="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3403.png" />
@@ -34924,1736 +34915,6 @@
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/7/15176769.jpg" />
   </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206000200 +0000" stop="20261206003000 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206003000 +0000" stop="20261206005800 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206005800 +0000" stop="20261206012600 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206012600 +0000" stop="20261206012800 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206012800 +0000" stop="20261206013400 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206013400 +0000" stop="20261206014800 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206014800 +0000" stop="20261206015000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206015000 +0000" stop="20261206023800 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206023800 +0000" stop="20261206033500 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206033500 +0000" stop="20261206043000 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206043000 +0000" stop="20261206044600 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206044600 +0000" stop="20261206050000 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206050000 +0000" stop="20261206052700 +0000">
-    <title lang="fr">20 Minutes Aréna</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15225133.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/1/15225120.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206052700 +0000" stop="20261206055400 +0000">
-    <title lang="fr">20 Minutes Aréna</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15225133.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/1/15225120.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206055400 +0000" stop="20261206060700 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206060700 +0000" stop="20261206062200 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206062200 +0000" stop="20261206064800 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206064800 +0000" stop="20261206065000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206065000 +0000" stop="20261206070400 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206070400 +0000" stop="20261206071900 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206071900 +0000" stop="20261206074500 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206074500 +0000" stop="20261206074700 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206074700 +0000" stop="20261206080000 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206080000 +0000" stop="20261206081500 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206081500 +0000" stop="20261206083800 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206083800 +0000" stop="20261206084000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206084000 +0000" stop="20261206085800 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206085800 +0000" stop="20261206094600 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206094600 +0000" stop="20261206104300 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206104300 +0000" stop="20261206104400 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206104400 +0000" stop="20261206111300 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206111300 +0000" stop="20261206112600 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206112600 +0000" stop="20261206114000 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206114000 +0000" stop="20261206115400 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206115400 +0000" stop="20261206115600 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206115600 +0000" stop="20261206121100 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206121100 +0000" stop="20261206122600 +0000">
-    <title lang="fr">Watt's In</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/0/15225086.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206122600 +0000" stop="20261206123900 +0000">
-    <title lang="fr">Ci né ma</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/8/15177892.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206123900 +0000" stop="20261206124000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206124000 +0000" stop="20261206130400 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206130400 +0000" stop="20261206130900 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206130900 +0000" stop="20261206133500 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206133500 +0000" stop="20261206133700 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206133700 +0000" stop="20261206135000 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206135000 +0000" stop="20261206140500 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206140500 +0000" stop="20261206143100 +0000">
-    <title lang="fr">20 Minutes Aréna</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15225133.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/1/15225120.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206143100 +0000" stop="20261206150100 +0000">
-    <title lang="fr">20 Minutes Aréna</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15225133.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/1/15225120.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206150100 +0000" stop="20261206150700 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206150700 +0000" stop="20261206151400 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206151400 +0000" stop="20261206152900 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206152900 +0000" stop="20261206153000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206153000 +0000" stop="20261206154500 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206154500 +0000" stop="20261206160000 +0000">
-    <title lang="fr">Ci né ma</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/9/8/15177892.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206160000 +0000" stop="20261206161400 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206161400 +0000" stop="20261206161500 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206161500 +0000" stop="20261206163000 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206163000 +0000" stop="20261206164000 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206164000 +0000" stop="20261206173000 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206173000 +0000" stop="20261206175800 +0000">
-    <title lang="fr">20 minutes pour Elles</title>
-    <category lang="fr">Aérobic</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/0/15861065.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206175800 +0000" stop="20261206182300 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206182300 +0000" stop="20261206182500 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206182500 +0000" stop="20261206183900 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206183900 +0000" stop="20261206185300 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206185300 +0000" stop="20261206190100 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206190100 +0000" stop="20261206195500 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206195500 +0000" stop="20261206204400 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206204400 +0000" stop="20261206214100 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206214100 +0000" stop="20261206214300 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206214300 +0000" stop="20261206221100 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206221100 +0000" stop="20261206223800 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261206223800 +0000" stop="20261207052100 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207052100 +0000" stop="20261207052700 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207052700 +0000" stop="20261207053800 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207053800 +0000" stop="20261207055200 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207055200 +0000" stop="20261207055300 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207055300 +0000" stop="20261207062100 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207062100 +0000" stop="20261207063500 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207063500 +0000" stop="20261207065000 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207065000 +0000" stop="20261207071800 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207071800 +0000" stop="20261207071900 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207071900 +0000" stop="20261207074100 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207074100 +0000" stop="20261207074600 +0000">
-    <title lang="fr">Horoscope amour</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/0/15225054.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207074600 +0000" stop="20261207081200 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207081200 +0000" stop="20261207081300 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207081300 +0000" stop="20261207082800 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207082800 +0000" stop="20261207084300 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207084300 +0000" stop="20261207090100 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207090100 +0000" stop="20261207095200 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207095200 +0000" stop="20261207104400 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207104400 +0000" stop="20261207104500 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207104500 +0000" stop="20261207110800 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207110800 +0000" stop="20261207111300 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207111300 +0000" stop="20261207113800 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207113800 +0000" stop="20261207113900 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207113900 +0000" stop="20261207115600 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207115600 +0000" stop="20261207121100 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207121100 +0000" stop="20261207122500 +0000">
-    <title lang="fr">Watt's In</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/0/15225086.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207122500 +0000" stop="20261207123900 +0000">
-    <title lang="fr">Ci né ma</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/5/15178500.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207123900 +0000" stop="20261207124100 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207124100 +0000" stop="20261207130300 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207130300 +0000" stop="20261207130800 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207130800 +0000" stop="20261207132100 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207132100 +0000" stop="20261207133700 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207133700 +0000" stop="20261207140500 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207140500 +0000" stop="20261207141800 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207141800 +0000" stop="20261207143400 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207143400 +0000" stop="20261207150100 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207150100 +0000" stop="20261207150800 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207150800 +0000" stop="20261207151500 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207151500 +0000" stop="20261207152900 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207152900 +0000" stop="20261207153000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207153000 +0000" stop="20261207154500 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207154500 +0000" stop="20261207155900 +0000">
-    <title lang="fr">Ci né ma</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/0/5/15178500.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207155900 +0000" stop="20261207160000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207160000 +0000" stop="20261207161500 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207161500 +0000" stop="20261207163000 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207163000 +0000" stop="20261207163100 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207163100 +0000" stop="20261207163800 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207163800 +0000" stop="20261207163900 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207163900 +0000" stop="20261207173000 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207173000 +0000" stop="20261207175300 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207175300 +0000" stop="20261207175400 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207175400 +0000" stop="20261207180800 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207180800 +0000" stop="20261207182500 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207182500 +0000" stop="20261207185100 +0000">
-    <title lang="fr">20 minutes pour Elles</title>
-    <category lang="fr">Aérobic</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/0/15861065.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207185100 +0000" stop="20261207185300 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207185300 +0000" stop="20261207190000 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207190000 +0000" stop="20261207195500 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207195500 +0000" stop="20261207204500 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207204500 +0000" stop="20261207213700 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207213700 +0000" stop="20261207214300 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207214300 +0000" stop="20261207221000 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207221000 +0000" stop="20261207223800 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207223800 +0000" stop="20261207230600 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207230600 +0000" stop="20261207233400 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261207233400 +0000" stop="20261208000100 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208000100 +0000" stop="20261208002900 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208002900 +0000" stop="20261208005700 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208005700 +0000" stop="20261208012800 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208012800 +0000" stop="20261208013400 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208013400 +0000" stop="20261208014800 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208014800 +0000" stop="20261208015000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208015000 +0000" stop="20261208024500 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208024500 +0000" stop="20261208033500 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208033500 +0000" stop="20261208042800 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208042800 +0000" stop="20261208043000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208043000 +0000" stop="20261208044500 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208044500 +0000" stop="20261208045800 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208045800 +0000" stop="20261208051200 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208051200 +0000" stop="20261208052700 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208052700 +0000" stop="20261208055400 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208055400 +0000" stop="20261208060800 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208060800 +0000" stop="20261208062300 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208062300 +0000" stop="20261208065100 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208065100 +0000" stop="20261208065200 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208065200 +0000" stop="20261208071400 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208071400 +0000" stop="20261208072000 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208072000 +0000" stop="20261208074800 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208074800 +0000" stop="20261208080100 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208080100 +0000" stop="20261208081600 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208081600 +0000" stop="20261208084300 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208084300 +0000" stop="20261208084400 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208084400 +0000" stop="20261208085900 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208085900 +0000" stop="20261208095400 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208095400 +0000" stop="20261208104500 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208104500 +0000" stop="20261208104600 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208104600 +0000" stop="20261208111300 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208111300 +0000" stop="20261208112700 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208112700 +0000" stop="20261208114200 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208114200 +0000" stop="20261208115600 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208115600 +0000" stop="20261208115800 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208115800 +0000" stop="20261208121300 +0000">
-    <title lang="fr">Watt's In</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/0/15225086.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208121300 +0000" stop="20261208122700 +0000">
-    <title lang="fr">Ci né ma</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/0/15178002.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208122700 +0000" stop="20261208122800 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208122800 +0000" stop="20261208124300 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208124300 +0000" stop="20261208125400 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208125400 +0000" stop="20261208131100 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208131100 +0000" stop="20261208133700 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208133700 +0000" stop="20261208135100 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208135100 +0000" stop="20261208140600 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208140600 +0000" stop="20261208143300 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208143300 +0000" stop="20261208145500 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208145500 +0000" stop="20261208150100 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208150100 +0000" stop="20261208150700 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208150700 +0000" stop="20261208151500 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208151500 +0000" stop="20261208151600 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208151600 +0000" stop="20261208153000 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208153000 +0000" stop="20261208154400 +0000">
-    <title lang="fr">Ci né ma</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/0/15178002.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208154400 +0000" stop="20261208154500 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208154500 +0000" stop="20261208160000 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208160000 +0000" stop="20261208161300 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208161300 +0000" stop="20261208161500 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208161500 +0000" stop="20261208162900 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208162900 +0000" stop="20261208163500 +0000">
-    <title lang="fr">Horoscope amour</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/0/15225054.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208163500 +0000" stop="20261208173000 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208173000 +0000" stop="20261208174300 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208174300 +0000" stop="20261208175800 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208175800 +0000" stop="20261208182800 +0000">
-    <title lang="fr">20 minutes pour Elles</title>
-    <category lang="fr">Aérobic</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/0/15861065.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208182800 +0000" stop="20261208182900 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208182900 +0000" stop="20261208185100 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208185100 +0000" stop="20261208185300 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208185300 +0000" stop="20261208190000 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208190000 +0000" stop="20261208195300 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208195300 +0000" stop="20261208204800 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208204800 +0000" stop="20261208214200 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208214200 +0000" stop="20261208221000 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208221000 +0000" stop="20261208223800 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208223800 +0000" stop="20261208230600 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208230600 +0000" stop="20261208233300 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261208233300 +0000" stop="20261209000100 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209000100 +0000" stop="20261209002900 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209002900 +0000" stop="20261209005700 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209005700 +0000" stop="20261209012700 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209012700 +0000" stop="20261209013400 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209013400 +0000" stop="20261209014900 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209014900 +0000" stop="20261209024200 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209024200 +0000" stop="20261209033700 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209033700 +0000" stop="20261209042800 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209042800 +0000" stop="20261209043400 +0000">
-    <title lang="fr">Horoscope amour</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/0/15225054.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209043400 +0000" stop="20261209044600 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209044600 +0000" stop="20261209050000 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209050000 +0000" stop="20261209052600 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209052600 +0000" stop="20261209054000 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209054000 +0000" stop="20261209055400 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209055400 +0000" stop="20261209062200 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209062200 +0000" stop="20261209064400 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209064400 +0000" stop="20261209065000 +0000">
-    <title lang="fr">Horoscope amour</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/5/0/15225054.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209065000 +0000" stop="20261209065100 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209065100 +0000" stop="20261209071900 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209071900 +0000" stop="20261209074100 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209074100 +0000" stop="20261209074700 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209074700 +0000" stop="20261209081500 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209081500 +0000" stop="20261209081600 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209081600 +0000" stop="20261209084200 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209084200 +0000" stop="20261209084300 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209084300 +0000" stop="20261209085800 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209085800 +0000" stop="20261209095100 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209095100 +0000" stop="20261209105000 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209105000 +0000" stop="20261209111400 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209111400 +0000" stop="20261209114100 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209114100 +0000" stop="20261209115600 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209115600 +0000" stop="20261209115700 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209115700 +0000" stop="20261209121100 +0000">
-    <title lang="fr">Ci né ma</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/0/15178006.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209121100 +0000" stop="20261209121200 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209121200 +0000" stop="20261209122700 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209122700 +0000" stop="20261209124200 +0000">
-    <title lang="fr">Watt's In</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/8/0/15225086.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209124200 +0000" stop="20261209130900 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209130900 +0000" stop="20261209132300 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209132300 +0000" stop="20261209133800 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209133800 +0000" stop="20261209140500 +0000">
-    <title lang="fr">Le grand journal des territoires</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/7/1/15200175.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/6/1/15200161.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/1/15200146.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/7/1/15200170.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209140500 +0000" stop="20261209142700 +0000">
-    <title lang="fr">On vous en dit +</title>
-    <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/8/0/15225081.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/7/0/15225071.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15225053.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209142700 +0000" stop="20261209143300 +0000">
-    <title lang="fr">Horoscope hebdomadaire</title>
-    <category lang="fr">Magazine de l'art de vivre</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/0/15225074.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209143300 +0000" stop="20261209145900 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209145900 +0000" stop="20261209150000 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209150000 +0000" stop="20261209150700 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209150700 +0000" stop="20261209151400 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209151400 +0000" stop="20261209151600 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209151600 +0000" stop="20261209153000 +0000">
-    <title lang="fr">Ci né ma</title>
-    <category lang="fr">Magazine culturel</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/0/0/15178006.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209153000 +0000" stop="20261209154300 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209154300 +0000" stop="20261209154500 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209154500 +0000" stop="20261209155900 +0000">
-    <title lang="fr">Scope !</title>
-    <category lang="fr">Interview</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/0/15225051.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209155900 +0000" stop="20261209161400 +0000">
-    <title lang="fr">Tu peux pas test</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/6/0/15225069.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/0/15225052.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209161400 +0000" stop="20261209161500 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209161500 +0000" stop="20261209162900 +0000">
-    <title lang="fr">Qu'est ce que tu food ?</title>
-    <category lang="fr">Magazine de services</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/9/0/15225095.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/7/0/15225078.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/5/0/15225056.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209162900 +0000" stop="20261209163700 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209163700 +0000" stop="20261209173000 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209173000 +0000" stop="20261209175600 +0000">
-    <title lang="fr">20 Minutes Aréna</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15225133.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/1/15225120.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209175600 +0000" stop="20261209182400 +0000">
-    <title lang="fr">20 Minutes Aréna</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15225133.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/1/15225120.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209182400 +0000" stop="20261209182600 +0000">
-    <title lang="fr">Agenda</title>
-    <category lang="fr">Journal</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/5/0/15225050.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209182600 +0000" stop="20261209185200 +0000">
-    <title lang="fr">Story</title>
-    <category lang="fr">Magazine d'information</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/1/15225111.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/9/0/15225091.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/6/0/15225068.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209185200 +0000" stop="20261209190000 +0000">
-    <title lang="fr">Planète C</title>
-    <category lang="fr">Magazine de la nature</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/1/1/15225119.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/9/0/15225097.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/0/15225083.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209190000 +0000" stop="20261209195800 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209195800 +0000" stop="20261209205100 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209205100 +0000" stop="20261209214600 +0000">
-    <title lang="fr">Les mystères de l'amour</title>
-    <category lang="fr">Série sentimentale</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/6/15177612.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/5/15177562.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/15177539.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/5/15177593.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209214600 +0000" stop="20261209221400 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209221400 +0000" stop="20261209224200 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209224200 +0000" stop="20261209231000 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209231000 +0000" stop="20261209233700 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
-  <programme channel="20MinutesTV.fr@SD" start="20261209233700 +0000" stop="20261210000400 +0000">
-    <title lang="fr">100% voyance</title>
-    <category lang="fr">Divertissement</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/1/1/15225112.jpg" />
-  </programme>
   <programme channel="BFMTV.fr@SD" start="20261206050000 +0000" stop="20261206090000 +0000">
     <title lang="fr">Week-end première</title>
     <sub-title lang="fr">end</sub-title>
@@ -45439,461 +43700,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/4/15181457.jpg" />
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/4/15181452.jpg" />
   </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206083000 +0000" stop="20261206090000 +0000">
-    <title lang="en">Bien Bati</title>
-    <sub-title lang="en">Blending The Old With The New</sub-title>
-    <desc lang="en">The Monastery of the Augustinian Sisters has been redesigned as a hotel complex focusing on harmony between the old and the new. At the Verdun Auditorium, the new arena perfectly sits side by side with the 1938 Art Deco wing and the beautiful EcoRad radiators.</desc>
-    <date>2023</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Culture / Lifestyle</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206090000 +0000" stop="20261206101900 +0000">
-    <title lang="en">Les As Du Jardin</title>
-    <sub-title lang="en">The Competition Begins</sub-title>
-    <desc lang="en">There are eight of them: Shirley, Sandrine, Maureen, Guillaume, Leny, Oliver, Matheo and Nicolas. Under the watchful eye of the show's patron, actor JoeyStarr, they will showcase the very best of their creativity and talent.</desc>
-    <credits>
-      <director>Laurent Desvaux</director>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Game show</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206101900 +0000" stop="20261206105000 +0000">
-    <title lang="en">Cuisine Ouverte:2024-2025</title>
-    <sub-title lang="en">In Binic, With Amelle Chahbi</sub-title>
-    <desc lang="en">Mory Sacko is at the port of Binic with actor and director Amelle Chahbi. On today's menu: abalone with butter and sake.</desc>
-    <date>2024</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Cooking</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E29</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206105000 +0000" stop="20261206111700 +0000">
-    <title lang="en">Tendance XXI</title>
-    <sub-title lang="en">Aubusson Manufactory/Bandana/Bohin/Wedding Dress</sub-title>
-    <desc lang="en">The Aubusson Manufactory is celebrating the 70th anniversary of The Lord of the Rings with tapestries inspired by the world of Tolkien. Find out all about the Indian origins of the bandana. Since 1833, the Bohin company has been making sewing accessories with unique expertise. The wedding dress is shaking up traditions.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Culture / Lifestyle</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S11 E22</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206111700 +0000" stop="20261206114200 +0000">
-    <title lang="en">Les Routes Du Gout</title>
-    <sub-title lang="en">Emma And Alfonso's Walk</sub-title>
-    <desc lang="en">An immersion in Campania, between tradition, authentic flavors and exceptional gastronomy. Together with Alfonso Iaccarino, meeting Tonino Santa Rosa, a local fisherman, Giovanni and Giuseppe, artisan ice cream makers. A stage that ends in the Michelin-starred restaurant Don Alfonso 1890, around a dish of scorpion fish pasta.</desc>
-    <credits>
-      <director>Emmanuelle Delteil</director>
-    </credits>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Cooking</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206114200 +0000" stop="20261206121500 +0000">
-    <title lang="en">Mon Plus Beau Village</title>
-    <sub-title lang="en">Veronique Barbier In Leglise</sub-title>
-    <desc lang="en">In the province of Luxembourg, Leglise is known for the tornado that devastated it in 1982. But since then, the village has proudly rebuilt itself. During her stay, Veronique Barbier notably meets Claudette and Gaston, a couple well known in the region, married for more than sixty years.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S6 E5</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206121500 +0000" stop="20261206124100 +0000">
-    <title lang="en">Vroum:2022-2023</title>
-    <sub-title lang="en">In The Orne</sub-title>
-    <desc lang="en">In the Orne, Laurent meets Erwann and Renaud, creators of a magazine devoted to the Mini. In Maxence's workshop, a Beetle specialist, Michel observes the restoration of several German models.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E17</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206124100 +0000" stop="20261206143000 +0000">
-    <title lang="en">Des Racines &amp; Des Ailes:2025</title>
-    <sub-title lang="en">In The Lyon Region</sub-title>
-    <desc lang="en">A trip to Lyon, right in the heart of the Festival of Lights! Every year, this event showcases the city's heritage through light installations by artists from around the world and attracts more than two million spectators.</desc>
-    <credits>
-      <director>Jean-Luc Orabon</director>
-    </credits>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E10</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206143000 +0000" stop="20261206150000 +0000">
-    <title lang="en">Bien Bati</title>
-    <sub-title lang="en">Blending The Old With The New</sub-title>
-    <desc lang="en">The Monastery of the Augustinian Sisters has been redesigned as a hotel complex focusing on harmony between the old and the new. At the Verdun Auditorium, the new arena perfectly sits side by side with the 1938 Art Deco wing and the beautiful EcoRad radiators.</desc>
-    <date>2023</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Culture / Lifestyle</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206150000 +0000" stop="20261206161900 +0000">
-    <title lang="en">Les As Du Jardin</title>
-    <sub-title lang="en">The Competition Begins</sub-title>
-    <desc lang="en">There are eight of them: Shirley, Sandrine, Maureen, Guillaume, Leny, Oliver, Matheo and Nicolas. Under the watchful eye of the show's patron, actor JoeyStarr, they will showcase the very best of their creativity and talent.</desc>
-    <credits>
-      <director>Laurent Desvaux</director>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Game show</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206161900 +0000" stop="20261206165000 +0000">
-    <title lang="en">Cuisine Ouverte:2024-2025</title>
-    <sub-title lang="en">In Binic, With Amelle Chahbi</sub-title>
-    <desc lang="en">Mory Sacko is at the port of Binic with actor and director Amelle Chahbi. On today's menu: abalone with butter and sake.</desc>
-    <date>2024</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Cooking</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E29</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206165000 +0000" stop="20261206171700 +0000">
-    <title lang="en">Tendance XXI</title>
-    <sub-title lang="en">Aubusson Manufactory/Bandana/Bohin/Wedding Dress</sub-title>
-    <desc lang="en">The Aubusson Manufactory is celebrating the 70th anniversary of The Lord of the Rings with tapestries inspired by the world of Tolkien. Find out all about the Indian origins of the bandana. Since 1833, the Bohin company has been making sewing accessories with unique expertise. The wedding dress is shaking up traditions.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Culture / Lifestyle</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S11 E22</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206171700 +0000" stop="20261206174200 +0000">
-    <title lang="en">Les Routes Du Gout</title>
-    <sub-title lang="en">Emma And Alfonso's Walk</sub-title>
-    <desc lang="en">An immersion in Campania, between tradition, authentic flavors and exceptional gastronomy. Together with Alfonso Iaccarino, meeting Tonino Santa Rosa, a local fisherman, Giovanni and Giuseppe, artisan ice cream makers. A stage that ends in the Michelin-starred restaurant Don Alfonso 1890, around a dish of scorpion fish pasta.</desc>
-    <credits>
-      <director>Emmanuelle Delteil</director>
-    </credits>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Cooking</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206174200 +0000" stop="20261206181500 +0000">
-    <title lang="en">Mon Plus Beau Village</title>
-    <sub-title lang="en">Veronique Barbier In Leglise</sub-title>
-    <desc lang="en">In the province of Luxembourg, Leglise is known for the tornado that devastated it in 1982. But since then, the village has proudly rebuilt itself. During her stay, Veronique Barbier notably meets Claudette and Gaston, a couple well known in the region, married for more than sixty years.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S6 E5</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206181500 +0000" stop="20261206184100 +0000">
-    <title lang="en">Vroum:2022-2023</title>
-    <sub-title lang="en">In The Orne</sub-title>
-    <desc lang="en">In the Orne, Laurent meets Erwann and Renaud, creators of a magazine devoted to the Mini. In Maxence's workshop, a Beetle specialist, Michel observes the restoration of several German models.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E17</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206184100 +0000" stop="20261206203000 +0000">
-    <title lang="en">Des Racines &amp; Des Ailes:2025</title>
-    <sub-title lang="en">In The Lyon Region</sub-title>
-    <desc lang="en">A trip to Lyon, right in the heart of the Festival of Lights! Every year, this event showcases the city's heritage through light installations by artists from around the world and attracts more than two million spectators.</desc>
-    <credits>
-      <director>Jean-Luc Orabon</director>
-    </credits>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E10</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206203000 +0000" stop="20261206210000 +0000">
-    <title lang="en">Bien Bati</title>
-    <sub-title lang="en">Blending The Old With The New</sub-title>
-    <desc lang="en">The Monastery of the Augustinian Sisters has been redesigned as a hotel complex focusing on harmony between the old and the new. At the Verdun Auditorium, the new arena perfectly sits side by side with the 1938 Art Deco wing and the beautiful EcoRad radiators.</desc>
-    <date>2023</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Culture / Lifestyle</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206210000 +0000" stop="20261206221900 +0000">
-    <title lang="en">Les As Du Jardin</title>
-    <sub-title lang="en">The Competition Begins</sub-title>
-    <desc lang="en">There are eight of them: Shirley, Sandrine, Maureen, Guillaume, Leny, Oliver, Matheo and Nicolas. Under the watchful eye of the show's patron, actor JoeyStarr, they will showcase the very best of their creativity and talent.</desc>
-    <credits>
-      <director>Laurent Desvaux</director>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Entertainment</category>
-    <category lang="en">Game show</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206221900 +0000" stop="20261206225000 +0000">
-    <title lang="en">Cuisine Ouverte:2024-2025</title>
-    <sub-title lang="en">In Binic, With Amelle Chahbi</sub-title>
-    <desc lang="en">Mory Sacko is at the port of Binic with actor and director Amelle Chahbi. On today's menu: abalone with butter and sake.</desc>
-    <date>2024</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Cooking</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E29</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206225000 +0000" stop="20261206231700 +0000">
-    <title lang="en">Tendance XXI</title>
-    <sub-title lang="en">Aubusson Manufactory/Bandana/Bohin/Wedding Dress</sub-title>
-    <desc lang="en">The Aubusson Manufactory is celebrating the 70th anniversary of The Lord of the Rings with tapestries inspired by the world of Tolkien. Find out all about the Indian origins of the bandana. Since 1833, the Bohin company has been making sewing accessories with unique expertise. The wedding dress is shaking up traditions.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Culture / Lifestyle</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S11 E22</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206231700 +0000" stop="20261206234200 +0000">
-    <title lang="en">Les Routes Du Gout</title>
-    <sub-title lang="en">Emma And Alfonso's Walk</sub-title>
-    <desc lang="en">An immersion in Campania, between tradition, authentic flavors and exceptional gastronomy. Together with Alfonso Iaccarino, meeting Tonino Santa Rosa, a local fisherman, Giovanni and Giuseppe, artisan ice cream makers. A stage that ends in the Michelin-starred restaurant Don Alfonso 1890, around a dish of scorpion fish pasta.</desc>
-    <credits>
-      <director>Emmanuelle Delteil</director>
-    </credits>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Cooking</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261206234200 +0000" stop="20261207001500 +0000">
-    <title lang="en">Mon Plus Beau Village</title>
-    <sub-title lang="en">Veronique Barbier In Leglise</sub-title>
-    <desc lang="en">In the province of Luxembourg, Leglise is known for the tornado that devastated it in 1982. But since then, the village has proudly rebuilt itself. During her stay, Veronique Barbier notably meets Claudette and Gaston, a couple well known in the region, married for more than sixty years.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S6 E5</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207001500 +0000" stop="20261207004100 +0000">
-    <title lang="en">Vroum:2022-2023</title>
-    <sub-title lang="en">In The Orne</sub-title>
-    <desc lang="en">In the Orne, Laurent meets Erwann and Renaud, creators of a magazine devoted to the Mini. In Maxence's workshop, a Beetle specialist, Michel observes the restoration of several German models.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E17</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207004100 +0000" stop="20261207023000 +0000">
-    <title lang="en">Des Racines &amp; Des Ailes:2025</title>
-    <sub-title lang="en">In The Lyon Region</sub-title>
-    <desc lang="en">A trip to Lyon, right in the heart of the Festival of Lights! Every year, this event showcases the city's heritage through light installations by artists from around the world and attracts more than two million spectators.</desc>
-    <credits>
-      <director>Jean-Luc Orabon</director>
-    </credits>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E10</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207023000 +0000" stop="20261207030000 +0000">
-    <title lang="en">Bien Bati</title>
-    <sub-title lang="en">Blending The Old With The New</sub-title>
-    <desc lang="en">The Monastery of the Augustinian Sisters has been redesigned as a hotel complex focusing on harmony between the old and the new. At the Verdun Auditorium, the new arena perfectly sits side by side with the 1938 Art Deco wing and the beautiful EcoRad radiators.</desc>
-    <date>2023</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Culture / Lifestyle</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207030000 +0000" stop="20261207035000 +0000">
-    <title lang="en">Silence, CA Pousse !:2025-2026</title>
-    <sub-title lang="en">The Origin Of Flowering Plants</sub-title>
-    <desc lang="en">Coming up: meeting Mathilda Motte, founder of La Maison du mochi; the origin of flowering plants; the Botanical Park of Upper Brittany; 'Pas de panique': at Sophie's.</desc>
-    <date>2026</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Decoration / Gardening</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E19</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207035000 +0000" stop="20261207041600 +0000">
-    <title lang="en">Outremer.story</title>
-    <sub-title lang="en">La Reunion</sub-title>
-    <desc lang="en">A journey a world away from the usual tourist hotspots for an immersive visit to Overseas France. Men and women, each treasuring a deep attachment to their land, act as our guides for this unique exploration of Overseas France and all the wealth of its culture, environment and heritage.</desc>
-    <date>2024</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Society</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S3 E1</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207041600 +0000" stop="20261207044500 +0000">
-    <title lang="en">Ding Dong : Les Speciaux</title>
-    <sub-title lang="en">Germany</sub-title>
-    <desc lang="en">In Berlin, Viola and Jan explore an urban monastery founded by Swiss people and home to several families. Then on to Hamburg, where the German adventure ends in... a theatre and with a nomadic couple who travel across Europe in a bus.</desc>
-    <date>2023</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207044500 +0000" stop="20261207051100 +0000">
-    <title lang="en">Chef Pays:2025-2026</title>
-    <sub-title lang="en">Fricassee</sub-title>
-    <desc lang="en">Chef Yin-Line Chea prepares a carrot fricassee with cream and spices.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Cooking</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E3</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207051100 +0000" stop="20261207053700 +0000">
-    <title lang="en">Chroniques Mediterraneennes Nature:2021-2022</title>
-    <sub-title lang="en">Baronnies Regional Park</sub-title>
-    <desc lang="en">Between Drome and the Hautes-Alpes, the Baronnies Regional Park is a hidden and little-known destination. A haven of unspoilt nature far from the main tourist routes, it is brimming with treasures.</desc>
-    <date>2021</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Discovery</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E14</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207053700 +0000" stop="20261207070000 +0000">
-    <title lang="en">Meteo A La Carte:2025-2026</title>
-    <desc lang="en">An interactive programme that's as fun as it is informative and reactive to the meteorological events of the moment. Reports from the regions and special subjects in the studio offer an easy way to better understand the impact weather has on health, nature, history and everyday life.</desc>
-    <date>2025</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Society</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E71</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207070000 +0000" stop="20261207075000 +0000">
-    <title lang="en">Silence, CA Pousse !:2025-2026</title>
-    <sub-title lang="en">The Origin Of Flowering Plants</sub-title>
-    <desc lang="en">Coming up: meeting Mathilda Motte, founder of La Maison du mochi; the origin of flowering plants; the Botanical Park of Upper Brittany; 'Pas de panique': at Sophie's.</desc>
-    <date>2026</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Decoration / Gardening</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">E19</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
-  <programme channel="TV5MondeStyle.fr@SD" start="20261207075000 +0000" stop="20261207081600 +0000">
-    <title lang="en">Outremer.story</title>
-    <sub-title lang="en">La Reunion</sub-title>
-    <desc lang="en">A journey a world away from the usual tourist hotspots for an immersive visit to Overseas France. Men and women, each treasuring a deep attachment to their land, act as our guides for this unique exploration of Overseas France and all the wealth of its culture, environment and heritage.</desc>
-    <date>2024</date>
-    <category lang="en">Magazine</category>
-    <category lang="en">Society</category>
-    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
-    <episode-num system="onscreen">S3 E1</episode-num>
-    <rating system="MPAA">
-      <value>G</value>
-    </rating>
-  </programme>
   <programme channel="TV5MondeStyle.fr@SD" start="20261207081600 +0000" stop="20261207084400 +0000">
     <title lang="en">Les Ambassadeurs:2026 E9 -Sint-Niklaas</title>
     <desc lang="en">Between Antwerp and Ghent, Sint-Niklaas charms visitors with its Art Deco architecture and warm atmosphere. Under the watchful eye of Saint Nicholas, whose statue dominates the main square, Nathalie discovers the city's church and the Romain De Vidts park, home to a bandstand with an unusual history.</desc>
@@ -47065,6 +44871,516 @@
     <category lang="en">Magazine</category>
     <category lang="en">Culture / Lifestyle</category>
     <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209164400 +0000" stop="20261209170500 +0000">
+    <title lang="en">L'epicerie:2026</title>
+    <sub-title lang="en">A Community Grocery Store Run By Secondary School Students</sub-title>
+    <desc lang="en">A community grocery store project run by fifth-year secondary school students combines several learning opportunities; maple where you least expect it; roasting to enhance flavours.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Cooking</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E13</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209170500 +0000" stop="20261209173100 +0000">
+    <title lang="en">Passe-Moi Les Jumelles</title>
+    <sub-title lang="en">A Leap Through Time</sub-title>
+    <desc lang="en">In the 1980s and 1990s, Stephane Ciompi and his buddies, pioneers of free skiing, traveled across Europe with shows as colorful as they were spectacular. Forty years later, on his 60th birthday, he takes on the challenge of attempting his signature jump again: a twisted double backflip.</desc>
+    <credits>
+      <director>Pascal Magnin</director>
+    </credits>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Discovery</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S13 E8</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209173100 +0000" stop="20261209183900 +0000">
+    <title lang="en">Meteo A La Carte:2025-2026</title>
+    <desc lang="en">An interactive programme that's as fun as it is informative and reactive to the meteorological events of the moment. Reports from the regions and special subjects in the studio offer an easy way to better understand the impact weather has on health, nature, history and everyday life.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E73</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209183900 +0000" stop="20261209190000 +0000">
+    <title lang="en">Demo De Mode</title>
+    <sub-title lang="en">Imane Ayissi</sub-title>
+    <desc lang="en">He was one of the first African designers to join French fashion's official calendar: a well-deserved honour. The designer Imane Ayissi offers a commentary for his autumn-winter 2024-2025 haute couture collection.</desc>
+    <date>2024</date>
+    <category lang="en">Short program</category>
+    <category lang="en">Culture / Lifestyle</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S1 E16</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209190000 +0000" stop="20261209195000 +0000">
+    <title lang="en">Silence, CA Pousse !:2025-2026</title>
+    <sub-title lang="en">The Gardens Of Roche Courbon</sub-title>
+    <desc lang="en">Contents: Savage Lands, the hard rock band linking music and biodiversity; plant robotics; in Saintonge, the floating gardens of Roche Courbon; Don't panic: back at Isabelle's.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Decoration / Gardening</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E21</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209195000 +0000" stop="20261209201600 +0000">
+    <title lang="en">Outremer.story</title>
+    <sub-title lang="en">Mayotte</sub-title>
+    <desc lang="en">A journey a world away from the usual tourist hotspots for an immersive visit to Overseas France. Men and women, each treasuring a deep attachment to their land, act as our guides for this unique exploration of Overseas France and all the wealth of its culture, environment and heritage.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S3 E3</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209201600 +0000" stop="20261209204500 +0000">
+    <title lang="en">Destination Expedition</title>
+    <sub-title lang="en">Lightning And Thunder</sub-title>
+    <desc lang="en">The men set out on their first major mountain trek in the Gastlosen. They practise rope handling, but the approach of a thunderstorm puts them at risk. Rapid decisions must be made. Will they make the right choices.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Discovery</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S3 E4</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209204500 +0000" stop="20261209211100 +0000">
+    <title lang="en">Nos Terres Gourmandes:2024</title>
+    <sub-title lang="en">Grenoble, Greens On The Plate</sub-title>
+    <desc lang="en">We head off to Isere on a vegetable and gourmet tour looking at Chef Christophe Aribert's approach and his fresh and summery recipes, which are loyal to the benefits of nature and the region.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Cooking</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E8</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209211100 +0000" stop="20261209213700 +0000">
+    <title lang="en">Vroum:2022-2023</title>
+    <sub-title lang="en">Pays D'auge</sub-title>
+    <desc lang="en">Laurent travels back in time thanks to several iconic models: a 1952 Citroen truck, a collection of Peugeot 203s and a 1928 Bugatti. Michel follows the Paris-Trouville rally aboard a 1908 car.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Discovery</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E18</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209213700 +0000" stop="20261209224600 +0000">
+    <title lang="en">Meteo A La Carte:2025-2026</title>
+    <desc lang="en">An interactive programme that's as fun as it is informative and reactive to the meteorological events of the moment. Reports from the regions and special subjects in the studio offer an easy way to better understand the impact weather has on health, nature, history and everyday life.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E73</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209224600 +0000" stop="20261209230000 +0000">
+    <title lang="en">L'art ET La Matiere</title>
+    <sub-title lang="en">Caran D'ache: Pencils, Drawing And Creativity</sub-title>
+    <desc lang="en">The prestigious world of Caran d'Ache, the iconic Swiss company known for the artisanal manufacture of pencils and drawing instruments for more than a century, and a visit to Passage de l'Ancre in Paris, a lush and colourful haven.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Culture / Lifestyle</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S9 E26</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209230000 +0000" stop="20261209235000 +0000">
+    <title lang="en">Silence, CA Pousse !:2025-2026</title>
+    <sub-title lang="en">The Gardens Of Roche Courbon</sub-title>
+    <desc lang="en">Contents: Savage Lands, the hard rock band linking music and biodiversity; plant robotics; in Saintonge, the floating gardens of Roche Courbon; Don't panic: back at Isabelle's.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Decoration / Gardening</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E21</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261209235000 +0000" stop="20261210001600 +0000">
+    <title lang="en">Outremer.story</title>
+    <sub-title lang="en">Mayotte</sub-title>
+    <desc lang="en">A journey a world away from the usual tourist hotspots for an immersive visit to Overseas France. Men and women, each treasuring a deep attachment to their land, act as our guides for this unique exploration of Overseas France and all the wealth of its culture, environment and heritage.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S3 E3</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210001600 +0000" stop="20261210003800 +0000">
+    <title lang="en">Bien Bati</title>
+    <sub-title lang="en">Churches With New Community Roles</sub-title>
+    <desc lang="en">In Sainte-Foy, St-Denys-du-Plateau church has become Monique-Corriveau library. On Kitcisakik peninsula, the church and the wooden huts are still used by the community. And we discover the profession as tinsmith and roofer.</desc>
+    <date>2023</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Culture / Lifestyle</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210003800 +0000" stop="20261210010300 +0000">
+    <title lang="en">Outremer.gourmand:2024-2025</title>
+    <sub-title lang="en">Stephan Perrotte</sub-title>
+    <desc lang="en">Chef and jam maker Stephan Perrotte joins Brice Laurent Dubois to make a pineapple, mango, passion fruit and coconut jam.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E7</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210010300 +0000" stop="20261210012800 +0000">
+    <title lang="en">Grandeur Nature:2024</title>
+    <sub-title lang="en">Nature, A Land Of Discovery And Learning</sub-title>
+    <desc lang="en">At the Maison du Parc-Botrange, Adrien meets Vinciane Schockert, a zoologist with a passion for nature. For her, it's time to see our green spaces for what they are: open-air universities. Then musician Noe Preszow gives us a vocal performance in a magnificent setting.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Discovery</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E2</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210012800 +0000" stop="20261210023700 +0000">
+    <title lang="en">Meteo A La Carte:2025-2026</title>
+    <desc lang="en">An interactive programme that's as fun as it is informative and reactive to the meteorological events of the moment. Reports from the regions and special subjects in the studio offer an easy way to better understand the impact weather has on health, nature, history and everyday life.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E73</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210023700 +0000" stop="20261210030000 +0000">
+    <title lang="en">L'art ET La Matiere</title>
+    <sub-title lang="en">Helena Guy Lhomme/Renaissance Style/Tutu Skirt</sub-title>
+    <desc lang="en">Helena Guy Lhomme sculpts wool, blending ancestral craftsmanship, contemporary innovation and ecological commitment. Also: fashion revisiting Renaissance style and the return of the tutu skirt.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Culture / Lifestyle</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S10 E17</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210030000 +0000" stop="20261210034900 +0000">
+    <title lang="en">Silence, CA Pousse !:2025-2026 E22 -Anne-Andree Carron</title>
+    <desc lang="en">Contents: meeting with Anne-Andree Carron, sculptor; matcha and mate; the Arboretum of Grandes Bruyeres; Don't panic: at Delphine's.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Decoration / Gardening</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210034900 +0000" stop="20261210041500 +0000">
+    <title lang="en">Outremer.story S3E4 -Guadeloupe, Stopover In Basse-Terre</title>
+    <desc lang="en">A journey a world away from the usual tourist hotspots for an immersive visit to Overseas France. Men and women, each treasuring a deep attachment to their land, act as our guides for this unique exploration of Overseas France and all the wealth of its culture, environment and heritage.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210041500 +0000" stop="20261210043700 +0000">
+    <title lang="en">Bien Bati</title>
+    <sub-title lang="en">Passing On</sub-title>
+    <desc lang="en">Paquet House is supporting two families with their restoration adventures. Elisa Gouin has inherited a family passion for her ancestral home. And a traditional builder passes on his know-how to his son.</desc>
+    <date>2023</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Culture / Lifestyle</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210043700 +0000" stop="20261210050200 +0000">
+    <title lang="en">Outremer.gourmand:2024-2025</title>
+    <sub-title lang="en">Rudy Laine</sub-title>
+    <desc lang="en">Chef Rudy Laine joins Brice Laurent Dubois to make an Afro-Caribbean bokit.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E8</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210050200 +0000" stop="20261210052700 +0000">
+    <title lang="en">Grandeur Nature:2024</title>
+    <sub-title lang="en">Nature As An Answer For Tomorrow</sub-title>
+    <desc lang="en">Opposite the Grand-Leez reed bed, Adrien meets up with Nathalie Fonder, an agronomist. An opportunity to reflect on the challenges and solutions for a greener future. Then a musical encounter with Grandgeorge, ambassador of green living.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Discovery</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E3</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210052700 +0000" stop="20261210063700 +0000">
+    <title lang="en">Meteo A La Carte:2025-2026</title>
+    <desc lang="en">An interactive programme that's as fun as it is informative and reactive to the meteorological events of the moment. Reports from the regions and special subjects in the studio offer an easy way to better understand the impact weather has on health, nature, history and everyday life.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E74</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210063700 +0000" stop="20261210070000 +0000">
+    <title lang="en">Demo De Mode</title>
+    <sub-title lang="en">Edouard Vermeulen</sub-title>
+    <desc lang="en">The Belgian designer Edouard Vermeulen, head of the Natan fashion house, knows better than anyone how to combine tradition with modernity. From his studio in Brussels, he offers a commentary for his autumn-winter 2024-2025 haute couture collection: feminine, elegant, contemporary.</desc>
+    <date>2024</date>
+    <category lang="en">Short program</category>
+    <category lang="en">Culture / Lifestyle</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S1 E19</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210070000 +0000" stop="20261210074900 +0000">
+    <title lang="en">Silence, CA Pousse !:2025-2026 E22 -Anne-Andree Carron</title>
+    <desc lang="en">Contents: meeting with Anne-Andree Carron, sculptor; matcha and mate; the Arboretum of Grandes Bruyeres; Don't panic: at Delphine's.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Decoration / Gardening</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210074900 +0000" stop="20261210081500 +0000">
+    <title lang="en">Outremer.story S3E4 -Guadeloupe, Stopover In Basse-Terre</title>
+    <desc lang="en">A journey a world away from the usual tourist hotspots for an immersive visit to Overseas France. Men and women, each treasuring a deep attachment to their land, act as our guides for this unique exploration of Overseas France and all the wealth of its culture, environment and heritage.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210081500 +0000" stop="20261210084100 +0000">
+    <title lang="en">Une Brique Dans Le Ventre:2025-2026</title>
+    <sub-title lang="en">Home Nestled In Greenery In The Province Of Liege</sub-title>
+    <desc lang="en">Heading to Chenee, in the province of Liege, to discover a hillside construction that blends perfectly into its wooded surroundings. Also featured: the eco-hotel Les Sorbiers on the banks of the Meuse; co-living in Madrid with Cohabs; installing a retractable clothesline in the garden.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Decoration / Gardening</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E2</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210084100 +0000" stop="20261210090600 +0000">
+    <title lang="en">Les Saisons De Pique-Assiette S15E10 -Agites Du Bocal: Lacto-Fermentation And Pickles</title>
+    <desc lang="en">Accompanied by Nathalie Devantay, Annick Jeanmairet shares the secrets of lacto-fermentation and pickles. Discovery of the day: Manon's cheese platters, a young cheesemaker from Vaud who won the cheese platter prize at the Swiss Cheese Awards, with platters composed like works of art.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Cooking</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210090600 +0000" stop="20261210093900 +0000">
+    <title lang="en">Mon Plus Beau Village</title>
+    <sub-title lang="en">Isabelle Hauben In Sprimont</sub-title>
+    <desc lang="en">The Liege comedian Isabelle Hauben presents Sprimont, in the former province of the Prince-Bishops. On the program, mechanics, a bit of smoke and lots of laughter... To accompany her on this journey, she is joined by David Jeanmotte. Hold on tight.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Discovery</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S6 E3</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210093900 +0000" stop="20261210110000 +0000">
+    <title lang="en">Meteo A La Carte:2025-2026</title>
+    <desc lang="en">An interactive programme that's as fun as it is informative and reactive to the meteorological events of the moment. Reports from the regions and special subjects in the studio offer an easy way to better understand the impact weather has on health, nature, history and everyday life.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E74</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210110000 +0000" stop="20261210114900 +0000">
+    <title lang="en">Silence, CA Pousse !:2025-2026 E22 -Anne-Andree Carron</title>
+    <desc lang="en">Contents: meeting with Anne-Andree Carron, sculptor; matcha and mate; the Arboretum of Grandes Bruyeres; Don't panic: at Delphine's.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Decoration / Gardening</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210114900 +0000" stop="20261210121500 +0000">
+    <title lang="en">Outremer.story S3E4 -Guadeloupe, Stopover In Basse-Terre</title>
+    <desc lang="en">A journey a world away from the usual tourist hotspots for an immersive visit to Overseas France. Men and women, each treasuring a deep attachment to their land, act as our guides for this unique exploration of Overseas France and all the wealth of its culture, environment and heritage.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210121500 +0000" stop="20261210124100 +0000">
+    <title lang="en">Tendance XXI</title>
+    <sub-title lang="en">Ivorian Fashion/Polo Bear/Ciment Soaps/Apron</sub-title>
+    <desc lang="en">Ivorian creativity is making its mark in Paris thanks to Olivia Perez. Everything you need to know about the Ralph Lauren Bear polo shirt, an iconic piece from the New York-based brand. Handmade soap still has plenty to offer. Welcome to Ciment, a soap-making workshop with a rather surprising name! The return of the apron to our wardrobes.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Culture / Lifestyle</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S12 E17</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210124100 +0000" stop="20261210130700 +0000">
+    <title lang="en">Le Gout Des Rencontres Normandes:2025 E14 -Summer Vegetable Pate En Croute In Saint-Maurice-Les-Charencey</title>
+    <desc lang="en">In the heart of Perche, Emeline crafts exquisite pate en croute with aspirations of becoming a true champion. Alongside David Gallienne, she prepares a summer vegetable version-perfect for seasonal aperitifs.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Cooking</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210130700 +0000" stop="20261210133300 +0000">
+    <title lang="en">Le Beau Velo De Ravel:2026</title>
+    <sub-title lang="en">Bievre</sub-title>
+    <desc lang="en">Heading to Bievre for a ride through the forests and landscapes of the Namur Ardennes. Accompanied by RTBF journalist Sebastien Nollevaux, Adrien Joveneau travels the roads of this charming municipality. Halfway through the journey, Julien Lapraille serves up a surprising sweet-and-savoury combination, before Faudel brings the day to a musical close.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Discovery</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E7</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210133300 +0000" stop="20261210144200 +0000">
+    <title lang="en">Meteo A La Carte:2025-2026</title>
+    <desc lang="en">An interactive programme that's as fun as it is informative and reactive to the meteorological events of the moment. Reports from the regions and special subjects in the studio offer an easy way to better understand the impact weather has on health, nature, history and everyday life.</desc>
+    <date>2025</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E74</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210144200 +0000" stop="20261210150000 +0000">
+    <title lang="en">Demo De Mode:2025</title>
+    <sub-title lang="en">Julien Fournie</sub-title>
+    <desc lang="en">On the Mogador Theatre runway, celebrating his 50th birthday and 16 years of his haute couture house, Julien Fournie unveils 'First Circus,' his spectacular Spring-Summer 2025 collection. An ode to imagination and creative freedom.</desc>
+    <date>2025</date>
+    <category lang="en">Short program</category>
+    <category lang="en">Culture / Lifestyle</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">E5</episode-num>
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210150000 +0000" stop="20261210154900 +0000">
+    <title lang="en">Silence, CA Pousse !:2025-2026 E22 -Anne-Andree Carron</title>
+    <desc lang="en">Contents: meeting with Anne-Andree Carron, sculptor; matcha and mate; the Arboretum of Grandes Bruyeres; Don't panic: at Delphine's.</desc>
+    <date>2026</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Decoration / Gardening</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210154900 +0000" stop="20261210161500 +0000">
+    <title lang="en">Outremer.story S3E4 -Guadeloupe, Stopover In Basse-Terre</title>
+    <desc lang="en">A journey a world away from the usual tourist hotspots for an immersive visit to Overseas France. Men and women, each treasuring a deep attachment to their land, act as our guides for this unique exploration of Overseas France and all the wealth of its culture, environment and heritage.</desc>
+    <date>2024</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Society</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <rating system="MPAA">
+      <value>G</value>
+    </rating>
+  </programme>
+  <programme channel="TV5MondeStyle.fr@SD" start="20261210161500 +0000" stop="20261210164400 +0000">
+    <title lang="en">Ding Dong : Les Speciaux</title>
+    <sub-title lang="en">Germany</sub-title>
+    <desc lang="en">In Berlin, Viola and Jan explore an urban monastery founded by Swiss people and home to several families. Then on to Hamburg, where the German adventure ends in... a theatre and with a nomadic couple who travel across Europe in a bus.</desc>
+    <date>2023</date>
+    <category lang="en">Magazine</category>
+    <category lang="en">Discovery</category>
+    <icon src="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch713_160_115" />
+    <episode-num system="onscreen">S1 E6</episode-num>
     <rating system="MPAA">
       <value>G</value>
     </rating>
