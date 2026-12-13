@@ -10,7 +10,6 @@ Alba Carolina TV
 Aleph Business
 Aleph News
 Alfa Omega TV
-AMC Europe Romania (576i)
 Angelus TV
 Antena 1 (Romania)
 Antena 3 CNN
@@ -29,20 +28,17 @@ Atomic Academy TV
 Atomic TV
 AXN Black (United States) Romania (576i)
 AXN CEE Romania
-AXN CEE Romania HD (576i)
+AXN CEE Romania HD (1080i)
 AXN Spin (576i)
 AXN White (United States) (576i)
 B1
-Balcan Music TV (1080i)
 Banat TV
-BBC Earth Romania (576i)
 BBC First Romania (576i)
 Beauty ON (576i)
 Bihor TV
 Bollywood Classic Romania
 Boom TV
 Bucovina TV (576i)
-Cartoon Network CEE Romania (576i)
 Cartoonito CEE Romania (576i)
 Chefi la cutite
 Chefi.ro
@@ -55,7 +51,6 @@ Cinemax 2 Romania (576i)
 Cinemax Central Europe
 CineWow (576i)
 Columna TV
-Comedy Central (Romania) (576i)
 Comedy Play (576i)
 Credo TV
 Crime + Investigation (Romania)
@@ -63,18 +58,16 @@ DeParinti.ro
 Digi 24
 Digi Animal World
 Digi Life
-Digi Sport 1 (576i)
-Digi Sport 2 (576i)
+Digi Sport 2 (1080i)
 Digi Sport 3 (576i)
-Digi Sport 4 (576i)
-Digi World (576i)
-Discovery Channel (Romania) (576i)
+Digi Sport 3 HD (1080i)
+Digi Sport 4 (1080i)
+Digi World
 Disney Channel (Bulgaria) (576i)
 Disney Channel (Romania) (576i)
 Disney Junior (Romania) (576i)
-Diva SD (576i)
+Diva (1080i)
 Dotto TV
-Duck TV (576i)
 EMI TV (576i)
 Etno TV
 Euronews Romania
@@ -84,16 +77,16 @@ Exploris (576i)
 Favorit TV
 Favorit TV2 (1080i)
 Film Cafe Romania (576i)
+Film Mania Romania
 Film Now (576i)
 FILMBOX+ Comedy Romania
 FILMBOX+ Hits Romania
 FILMBOX+ Love & Crime Romania
 FILMBOX+ One Romania
 Food Network (Romania) (576i)
-Formula 1 AntenaPlay
-Formula 2 AntenaPlay
+Food Network (Romania) HD (1080i)
 Gorj TV
-H!t Music Channel (Romania) (576i)
+H!t Music Channel (576i)
 Happy Channel HD (1080i)
 HBO (Romania) (576i)
 HBO 2 (Romania) (576i)
@@ -116,7 +109,6 @@ Insula non stop (576i)
 Intermedia TV
 iRoast
 iUmor
-JimJam (Romania)
 JOB TV
 Kanal D (Romania)
 Kanal D2 (1080i)
@@ -148,13 +140,14 @@ Music Channel SD (576i)
 Nasul TV
 National 24 Plus
 National Geographic (Romania) (576i)
+National Geographic (Romania) HD (1080i)
 National Geographic Wild (Romania)
 National Geographic Wild (Romania) HD (1080i)
 National TV
 National TV2 (1080i)
 NBA AntenaPlay
 NCN
-NHL AntenaPlay
+NHL AntenaPlay (576i)
 Nick Jr. (Romania) (576i)
 Nickelodeon (Romania) (576i)
 Nicktoons (Romania)
@@ -170,12 +163,9 @@ Prima Sport 1
 Prima Sport 2
 Prima Sport 3
 Prima Sport 4
-Prima Sport 5
-Prima Sport PPV 1
-Prima Sport PPV 2
 Prima TV (Romania)
 Pro Arena
-Pro Cinema (576i)
+Pro Cinema
 PRO TV
 PRO TV International
 PROFI 24 TV
@@ -210,6 +200,7 @@ SkyShowtime 1
 SkyShowtime 2
 Slager TV
 Smart Radio
+Smart TV (576i)
 SperantaTV
 Sport Extra
 Sport Total FM (576i)
@@ -239,8 +230,11 @@ TV SUD
 TV1 (Romania) (576i)
 TVPlus Suceava
 TVR 1
+TVR 1 HD (1080i)
 TVR 2
+TVR 2 HD (1080i)
 TVR 3
+TVR 3 HD (1080i)
 TVR Cluj
 TVR Craiova
 TVR Cultural
@@ -253,12 +247,8 @@ TVR Targu-Mures
 TVR Timisoara
 TVSat
 UTV (Romania) (576i)
+UTV (Romania) HD (1080i)
 Viasat Epic Drama Romania (576i)
-Viasat Explore (Romania)
-Viasat History (Romania) (576i)
 Viasat Kino (Romania) (576i)
-Viasat Nature (Romania) (576i)
-Voyo Events
-Voyo Sport 1
 Warner TV (Romania) (576i)
 Zece TV

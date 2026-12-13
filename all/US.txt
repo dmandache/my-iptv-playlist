@@ -26,12 +26,12 @@
 3TV
 48 Hours
 50 Cent Action
+60 Days In by A&E
 70s Cinema
 80s Rewind
 90's Kids
 90s Kids TV 2
 90s Throwback
-A&E
 Aastha International
 ABC
 ABC KAAL
@@ -125,6 +125,7 @@ Al-Fady TV
 Al-Mahdi TV
 Alabama Weather Network
 Aliento Vision
+Alkalema TV
 Alkarma TV Australia
 Alkarma TV Family
 Alkarma TV Middle East
@@ -180,6 +181,7 @@ AuroraTV
 Autentic History
 Autentic Travel
 Avang TV
+AVI
 AVI Rewind
 AWE
 AWE International
@@ -250,6 +252,8 @@ BMC-HD TV
 bon appetit
 Bonanza
 Boomerang (United States)
+Botflix Kids
+Botflix News Network
 Botflix Radioo
 Botflix TV
 Bounce
@@ -354,6 +358,7 @@ Cine Premiere
 Cine Romantico
 Cine Sony
 Cine Terror
+CineLatino
 Cinemax (United States) West
 Cinemax Classics
 Cinemax Hits
@@ -477,6 +482,7 @@ Discovery Channel (United States)
 Discovery Turbo (United States)
 Disney Channel (United States)
 Disney Junior (United States)
+Disney XD (United States)
 District of Columbia Network
 Diya TV
 DKN
@@ -532,6 +538,7 @@ Fernandina Beach Channel
 FGTV (United States)
 Fierro a Fondo TV
 FIFA+ United States
+Fight Network
 FilAmTV Network
 FilmRise Forensic Files
 FINTECH.TV
@@ -597,8 +604,9 @@ Fun Roads
 Funny AF
 Fuse
 FX (United States)
+FXX
+FYI
 G10TV
-Gagsnetwork
 Galavision East
 Galavision West
 Galveston County TV
@@ -679,6 +687,7 @@ Hope Channel Inter-America English
 Hope Channel International
 Hope Channel North America
 Hope4Life TV
+Horizons Wild
 Hot Bench
 HSN
 HSN West
@@ -779,6 +788,7 @@ Leominster TV Public
 Lex TV
 LGTV
 Lifetime
+Lifetime Movies
 LifevisionTV
 Lindell TV
 Little Guyana TV
@@ -816,6 +826,7 @@ Lucky Dog
 Maawj TV
 Mad Dog and Merrill
 Made In Hollywood
+MaEzer Semay TV
 MagellanTV Now
 Magnificent Movies Network
 Majestad TV
@@ -962,7 +973,6 @@ Newsmax Spanish
 Newsmax TV
 Newsy
 NFL Channel
-NFL Network
 NHL Network
 NHRA TV
 Nick Jr. (United States)
@@ -1054,6 +1064,7 @@ PHXTV
 Pickleball TV
 PixL TV
 Placid
+Pleasant Programming
 Pluto TV Action
 Pluto TV Adventure
 Pluto TV Anime
@@ -1259,7 +1270,6 @@ Swamiji TV American
 Swerve Combat
 Swerve Sports
 SYFY
-Taiwan Plus TV
 Talkin Live Classics TV
 TAP TV Channel 23
 TAP TV Channel 24
@@ -1307,7 +1317,6 @@ The Chat Show Channel
 The City of Marina
 The Conners
 The Country Network
-The CW KWCH-DT
 The CW WWBT
 The Design Network
 The Doctors
@@ -1415,6 +1424,7 @@ TVSA Public Channel
 TyC Sports USA
 UCTV
 Unbeaten
+Uncion TV (United States)
 Unidentified
 UniMas KFTR-DT
 UniMas KUVN-DT
@@ -1450,6 +1460,7 @@ Vevo Pop
 Vevo R&B
 Vevo Retro Rock
 Vevo True School Hip-Hop
+VH010
 VH1
 VH1 Queens of Reality
 VICE TV

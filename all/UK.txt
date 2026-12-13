@@ -83,6 +83,7 @@ CBeebies (United Kingdom)
 Channel 4 (United Kingdom)
 Channel S (United Kingdom)
 Clubbing TV UK
+Clubland TV (576i)
 CNBC UK
 CSI: Crime Scene Investigation
 DAZN Combat
@@ -94,7 +95,7 @@ Dog Whisperer
 Duck Dynasty
 Dunya News UK
 Eman Channel
-English Club TV (576i)
+English Club TV
 ENT Channel
 ENT Family
 Eurochannel
@@ -226,7 +227,6 @@ Star Vijay UK
 StarPlus
 Strongman UK
 Takbeer TV
-Talking Pictures TV
 talkSPORT
 TalkTV
 Tastemade UK
@@ -234,15 +234,12 @@ TBN UK
 Teletubbies
 That's 70s
 That's 80s
-That's TV
 The Chat Show Channel
 The Graham Norton Show
 The Nanny
 The Pet Collective UK
 Tiny Pop
-Tiny Pop +1
 TJC
-Together TV
 Top Gear
 Totalmusic
 Totalmusic 2000s
@@ -252,10 +249,7 @@ Totalmusic Dance
 Trace UK
 Trailers UK
 True Crime
-TV One
 TV Warehouse
-U&Alibi
-U&W
 Undercover Boss Global
 Unsolved Mysteries UK
 Utsav Bharat

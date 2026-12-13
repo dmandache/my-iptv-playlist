@@ -1,7 +1,7 @@
 # Keep list for FR
 # One channel name per line. Lines starting with # are ignored.
 # Remove channels you do not want to keep.
-20 Minutes TV
+13eme Rue
 6ter
 AB1
 Action
@@ -37,7 +37,6 @@ BTL TV (Netherlands)
 C Star
 Caillou
 Canal J
-Canal+
 Cannes Lerins TV
 Chasse & Peche
 Cine 666 by Pluto TV
@@ -54,7 +53,6 @@ Cine Thrillers by Pluto TV
 Cine Western (France)
 Cine Western by Pluto TV
 Cine+ Classic
-Cine+ Frisson
 Clubbing TV France
 CNews
 CNEWS PRIME
@@ -63,7 +61,6 @@ Comedy Central (France)
 Crime District
 DBM TV
 Detective Conan France
-Discovery Channel (France)
 Disney Channel (France)
 Disney Jr. (France)
 Dossiers FBI
@@ -120,6 +117,7 @@ MDL
 Melody
 Mezzo
 Mezzo Live
+MGG TV
 Monte Carlo Digital Television
 Moselle TV
 Motorvision+
@@ -173,6 +171,7 @@ Sony One Blacklist
 Sony One Favoris
 Sony One Hits Action
 Sony One Hits Comedie
+Sud1ere
 Syfy
 T18
 Tebeo TV (576i)

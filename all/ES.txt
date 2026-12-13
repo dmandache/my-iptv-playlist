@@ -5,11 +5,11 @@
 101tv Cadiz
 101tv Malaga
 101tv Sevilla
-12tv
+12tv Alicante
 24 Horas (Spain)
 24 Horas Canarias
 24 Horas Catalunya
-28 kanala
+28 Kanala Tolosa
 3Cat Cameres del temps
 3Cat Exclusiu 1
 3Cat Exclusiu 2
@@ -28,16 +28,17 @@ A Nove TV
 A Punt
 Activa TV
 Actualidad 360
+Afortunadas TV
+Ahora TV Tenerife
 Alacanti TV
 Alcarria TV
 Almeria 24h TV
 Ana y los 7
-Andromeda
 Angel TV Spanish
 Anime Vision
 Anime Vision Classics
 Antena 3 Internacional
-Arabi TV
+Arabi TV Yecla
 Archivos Forenses
 Atlantico Television
 AXN White (United States) (576i)
@@ -45,28 +46,31 @@ Az Corazon
 Bailen TV
 BBC Drama
 BCN Gospel TV
-BDN
+BDN Badalona
+Beteve
 Bob Esponja
 Boing (Spain)
 Bom Cine
 Bon Dia TV
 BTL TV (Netherlands)
 BurrianaTeVe
-Cadena Elite
+Cadena Elite Granada
 Canal 10 Emporda
 Canal 2000
-Canal 25 TV
+Canal 25 TV Barbastro
 Canal 3 TV Biar
 Canal 33 Madrid
+Canal 4 Catalunya
+Canal 4 Mallorca
 Canal 4 Mancha Centro
-Canal 45
-Canal 56
+Canal 4 Tenerife
+Canal 45 Andujar
+Canal 56 Castellon
 Canal 7 TeleValencia
 Canal Coin TV
 Canal Diocesano
 Canal Donana
 Canal Extremadura
-Canal Luz Television
 Canal Malaga RTV
 Canal Parlamento
 Canal San Roque
@@ -74,17 +78,17 @@ Canal Sierra de Cadiz
 Canal Sur 2
 Canal Sur Andalucia
 Canal Sur Noticias
+Canal Taronja Anoia
 Canal Taronja Comarques Centrals
 Canal Taronja Osona i Moianes
 Canal Terrassa
-CanalCosta
+CanalCosta Huelva
 Cancionero TV
 Cetelmon TV
 Cine Friki
 Cine Western (Spain)
 Ciudades del Ocio TV
 Clan
-CMM TV
 Comedia a lo bestia de Pluto TV
 Condavision
 Congreso de los Diputados 1
@@ -93,10 +97,11 @@ Congreso de los Diputados 3
 Congreso de los Diputados 4
 Congreso de los Diputados 5
 Corts Valencianes
-Costa Noroeste TV
+Costa Noroeste TV Sanlucar de Barrameda
 Crimen & Historia
 Curro Jimenez
 DAZN F1
+Dejate de Historias TV
 Detective Conan
 Diez TV Las Villas
 Diez TV Ubeda
@@ -117,7 +122,7 @@ Esport3
 Esport3 Originals
 Este Canal TV
 Estepona Television
-EsTuTele
+EsTuTele Madrid
 ETB 1
 ETB 2
 ETB Events 1
@@ -131,18 +136,17 @@ FIFA+ Spain
 France 24 Spanish
 Fuengirola TV
 Fuerteventura TV
-Galicia TV America
 Galicia TV Europa
 Goiena Eus
+Goierri Irrati Telebista
 Guada TV
 Hamaika Telebista
 Historia
 Historia Y Vida
-Huelva Conecta TV
-Imas TV
+Huelva TV
+Imas TV Ciudad Real
 Interalmeria TV
-Intercomarcal TV
-KinoKazka
+Intercomarcal TV Alicante
 KTO
 La 1
 La 1 Canarias
@@ -153,7 +157,7 @@ La 2 Catalunya
 La 8 Mediterraneo
 La Rosa de Guadalupe
 La Septima
-Lancelot TV
+Lancelot TV Lanzarote
 LiraTV
 Lleida Televisio
 Logos TV (Spain)
@@ -165,7 +169,6 @@ M95 Television Marbella
 Maestrat TV
 Mataro Televisio
 Medium (Germany)
-Mega (Spain)
 Mijas 3.40TV
 Mirame TV
 Molahits TV
@@ -176,19 +179,18 @@ MTV Originals
 MTV Verguenza ajena
 Music TV Granada
 MyTime Movie Network (Spain)
-NatureTime
 NatureTime ES
 Negocios TV
 Nortevision
-Nova (Spain)
+OcioNews TV
+Oizmendi Telebista
 Olympic Channel
-Onda 15 TV
 Onda Algeciras
 Onda Cadiz
+Onda Madrid
 Onda Valencia TV
 One Piece Spain
 Penedes Televisio
-Pequeradio
 Piera TV
 Platzi TV
 Pluto TV Animales
@@ -216,6 +218,7 @@ Pluto TV Telenovelas Clasicas
 Pluto TV Western ES
 Pluto TV Zombies
 POP World TV
+Popular TV Cantabria
 Popular TV Murcia
 PTV Cordoba
 PTV Granada
@@ -237,32 +240,32 @@ RT en Espanol
 RTV Manilva
 RTV Vida
 RTVC Cardedeu
-Sal Television
+Sal Television Cadiz
 SensaCine TV x Pluto
-Sevilla FC TV
-Sin tetas no hay paraiso
 Sol Musica
-Solidaria TV
 South Park Version Original
 SpektraTV
 Squirrel
 Squirrel 2
-Sundance TV (Spain)
 SX3
+Tac12 Camp de Tarragona
 Taroteame
 TBN Espana
-TEF
-Tele 7
+TEF Eivissa i Formentera
+Tele 7 Bizkaia
 Tele Elx
 Tele Safor
 TeleBilbao
 Teledeporte
 Teleganes
 Telemadrid
+Telemadrid INT
+Telemino
+Telemotril
 Teleonuba
 TeleRibera
 TeleVigo
-Television Aranda
+Television Aranda de Duero
 Television Canaria
 Television Consciente
 Television de San Vicente
@@ -270,12 +273,12 @@ Tenerife Plus TV
 The Pet Collective Spain
 Tito TV
 Todo Novelas
-Torrevision
+Torrevision Alhaurin de la Torre
 Trece (Spain)
 Tuya La Janda Television
+TV Almassora
 TV BRICS Spanish
 TV Costa Brava
-TV Girona
 TV L'Hospitalet
 TV Sabadell-Valles
 TV3 (Spain)
@@ -285,6 +288,7 @@ TVA (Spain)
 TVE Internacional Europe
 TVE Star
 TVG Cativos
+TVG Infantil
 TVG Mira Radio Galega
 TVG Mocinos
 TVG Pequerrechos
@@ -292,7 +296,7 @@ TVG2
 TVM Cordoba
 TVO Jesus
 TVOMIX
-TVR (Spain)
+TVR La Rioja
 TVReus
 Une Vinalopo
 Unidad de investigacion
@@ -302,8 +306,9 @@ Vaya semanita
 Ventdelnord TV
 Vinx TV
 Vision 6 TV
-VOTV
+VOTV Valles Oriental
 WaterBear
+Xaloa Telebista
 XPTV US
 XPTV1
 XPTV2
