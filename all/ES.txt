@@ -17,12 +17,16 @@
 3Cat Plats bruts
 3CatInfo
 7TV
+7TV Bahia
 7TV Cordoba
+7TV Costa Noroeste
 7TV Jaen
 7TV Jerez
 7TV Malaga
 7TV Sevilla
+7TV Sierra
 8 La Marina TV
+8 TV Cadiz
 9 la Loma TV
 A Nove TV
 A Punt
@@ -33,6 +37,7 @@ Ahora TV Tenerife
 Alacanti TV
 Alcarria TV
 Almeria 24h TV
+AMC Europe Spain
 Ana y los 7
 Angel TV Spanish
 Anime Vision
@@ -41,6 +46,9 @@ Antena 3 Internacional
 Arabi TV Yecla
 Archivos Forenses
 Atlantico Television
+Atrescine (1080i)
+Atreseries Internacional (1080i)
+AXN (Spain)
 AXN White (United States) (576i)
 Az Corazon
 Bailen TV
@@ -48,6 +56,7 @@ BBC Drama
 BCN Gospel TV
 BDN Badalona
 Beteve
+Betis TV
 Bob Esponja
 Boing (Spain)
 Bom Cine
@@ -71,10 +80,10 @@ Canal Coin TV
 Canal Diocesano
 Canal Donana
 Canal Extremadura
+Canal Hollywood
 Canal Malaga RTV
 Canal Parlamento
 Canal San Roque
-Canal Sierra de Cadiz
 Canal Sur 2
 Canal Sur Andalucia
 Canal Sur Noticias
@@ -100,7 +109,6 @@ Corts Valencianes
 Costa Noroeste TV Sanlucar de Barrameda
 Crimen & Historia
 Curro Jimenez
-DAZN F1
 Dejate de Historias TV
 Detective Conan
 Diez TV Las Villas
@@ -111,8 +119,10 @@ Durangaldeko Telebista
 El 33
 El 33 Originals
 El Comisario
+El Confidencial TV
 El encantador de perros
 El Mueble
+El Pais TV
 El Toro TV
 Elche 7 TV
 Empenos a lo bestia
@@ -129,8 +139,6 @@ ETB Events 1
 ETB1 On
 ETB2 On
 etv
-Eurosport 1 Spain
-Eurosport 2 Spain
 EWTN Espana
 FIFA+ Spain
 France 24 Spanish
@@ -171,6 +179,7 @@ Mataro Televisio
 Medium (Germany)
 Mijas 3.40TV
 Mirame TV
+MIXIA TV
 Molahits TV
 Mr Bean Animated ES
 MTV Embarazada a los 16
@@ -181,6 +190,7 @@ Music TV Granada
 MyTime Movie Network (Spain)
 NatureTime ES
 Negocios TV
+Nickelodeon (Spain)
 Nortevision
 OcioNews TV
 Oizmendi Telebista
@@ -191,6 +201,7 @@ Onda Madrid
 Onda Valencia TV
 One Piece Spain
 Penedes Televisio
+Pequeradio
 Piera TV
 Platzi TV
 Pluto TV Animales
@@ -251,6 +262,7 @@ SX3
 Tac12 Camp de Tarragona
 Taroteame
 TBN Espana
+TCM (Spain)
 TEF Eivissa i Formentera
 Tele 7 Bizkaia
 Tele Elx

@@ -17,6 +17,8 @@ Antenne Reunion
 arte (France)
 Automoto la chaine
 beIN Sports 1 France
+beIN Sports 2 France
+Berbere TV
 BFM Alsace
 BFM Business
 BFM Cote d'Azur
@@ -37,6 +39,10 @@ BTL TV (Netherlands)
 C Star
 Caillou
 Canal J
+Canal+
+Canal+ Box Office
+Canal+ Docs
+Canal+ Foot
 Cannes Lerins TV
 Chasse & Peche
 Cine 666 by Pluto TV
@@ -53,15 +59,16 @@ Cine Thrillers by Pluto TV
 Cine Western (France)
 Cine Western by Pluto TV
 Cine+ Classic
+Cine+ Emotion
+Cine+ Frisson
 Clubbing TV France
 CNews
 CNEWS PRIME
-Comedie+
 Comedy Central (France)
 Crime District
 DBM TV
 Detective Conan France
-Disney Channel (France)
+Discovery Channel (France)
 Disney Jr. (France)
 Dossiers FBI
 Emotion L
@@ -85,7 +92,6 @@ Franceinfo
 Francophonie24
 Frequence Novelas
 Generations TV
-Golf +
 Gong
 Gulli
 HANDICAP TV
@@ -130,11 +136,16 @@ NatureTime France
 Nickelodeon (France)
 Nickelodeon Junior
 Nicktoons (France)
+Novelas TV
 NOVO19
 NRJ Hits
 One Piece FR
 P2M TV
 Paris Premiere
+Piwi+
+Planete+
+Planete+ Aventure
+Planete+ Crime
 Pluto TV 90's Classics
 Pluto TV Animaux
 Pluto TV ANIME GO!
@@ -157,8 +168,10 @@ Pluto TV Telerealite France
 Pluto TV Toons FR
 Puissance TV
 Qwest TV Jazz & Beyond
+RFM TV
 RMC Decouverte
 RMC Life
+RMC Sport 1
 RMC Story
 RT France
 RTL9
@@ -174,12 +187,15 @@ Sony One Hits Comedie
 Sud1ere
 Syfy
 T18
+TCM Cinema
 Tebeo TV (576i)
 TeleGohelle
+Teletoon+
 Teva
 TF1
 TF1 Series Films
 TFX
+TiJi (France)
 TiVi5 Monde
 TMC
 Tout le monde deteste Chris
@@ -207,6 +223,7 @@ TV Breizh
 TV Monaco
 TV Mulhouse
 TV3V
+TV5 Monde
 TV5Monde France Belgium Switzerland Monaco
 TV5Monde Info
 TV5Monde Style

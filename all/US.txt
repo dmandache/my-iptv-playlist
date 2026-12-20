@@ -79,6 +79,7 @@ ABN Urdu
 Absolute Reality by WE TV
 Acapulco Shore US
 ACC Digital Network
+ACC Network
 Access 19
 Access 4 PAC
 Access Humboldt
@@ -202,6 +203,7 @@ BATV Government Channel
 BATV Government TV
 BATV Public Channel
 Baywatch
+BBC America
 BBC Drama US
 BBC Earth US
 BBC Food
@@ -210,7 +212,6 @@ Beach TV Florida & Alabama
 Beach TV Key West & Florida Keys
 Beach TV Myrtle Beach & The Grand Strand
 Beach TV Panama City
-beIN Sports USA
 beIN SPORTS XTRA
 beIN SPORTS XTRA en Espanol
 BEK News
@@ -288,7 +289,6 @@ Capital City Connection Montgomery
 Car Chase
 Cars.TV
 Cartoon Network (United States)
-Cartoon Network (United States) HD East
 Cartoon Network (United States) West
 Catholic Faith Network
 Catholic TV
@@ -479,10 +479,9 @@ Detroit Channel 22
 Detroit Channel 68
 Didgah TV
 Discovery Channel (United States)
+Discovery Science (United States)
 Discovery Turbo (United States)
-Disney Channel (United States)
 Disney Junior (United States)
-Disney XD (United States)
 District of Columbia Network
 Diya TV
 DKN
@@ -552,47 +551,45 @@ FNX KVCR-DT
 Food Network (United States)
 Forensic Files
 Forever Kids
-Fox (United States) KBSI
-Fox (United States) KCPQ
-Fox (United States) KDFW
-Fox (United States) KMSP-TV
-Fox (United States) KRIV
-Fox (United States) KSAZ-TV
-Fox (United States) KSTU
-Fox (United States) KTBC
-Fox (United States) KTTV
-Fox (United States) KVVU-TV
-Fox (United States) WAGA-TV
-Fox (United States) WALA-TV
-Fox (United States) WBRC
-Fox (United States) WDRB
-Fox (United States) West
-Fox (United States) WFTX-TV
-Fox (United States) WFXT
-Fox (United States) WHBQ-TV
-Fox (United States) WHNS
-Fox (United States) WITI
-Fox (United States) WJBK
-Fox (United States) WNYW
-Fox (United States) WTTG
-Fox (United States) WTVT
-Fox (United States) WTXF-TV
-Fox (United States) WVUE-DT
-Fox (United States) WXIX-TV
-Fox (United States) WXMI
-Fox (United States) WXXV-TV
 Fox Business Network
 Fox Deportes
+Fox KBSI
+Fox KCPQ
+Fox KDFW
+Fox KMSP-TV
+Fox KRIV
+Fox KSAZ-TV
+Fox KSTU
+Fox KTBC
+Fox KTTV
+Fox KVVU-TV
 Fox News Channel
-Fox News International
 Fox News Radio
 Fox Soul
 Fox Sports 1
-Fox Sports 2
+Fox WAGA-TV
+Fox WALA-TV
+Fox WBRC
+Fox WDRB
 Fox Weather
 Fox Weather KTVU
 Fox Weather WFLD
 Fox Weather WOFL
+Fox West
+Fox WFTX-TV
+Fox WFXT
+Fox WHBQ-TV
+Fox WHNS
+Fox WITI
+Fox WJBK
+Fox WNYW
+Fox WTTG
+Fox WTVT
+Fox WTXF-TV
+Fox WVUE-DT
+Fox WXIX-TV
+Fox WXMI
+Fox WXXV-TV
 Free Speech TV
 Free Stuff
 Freebie TV
@@ -603,7 +600,6 @@ Fubo Sports Network
 Fun Roads
 Funny AF
 Fuse
-FX (United States)
 FXX
 FYI
 G10TV
@@ -657,8 +653,6 @@ Harvest USA
 Hasbro Legends
 HauntTV
 HBCU-GO Sports
-HBO (United States)
-HBO Hits
 HBTV
 HCTV Educational Access Channel
 HCTV Government Channel
@@ -666,7 +660,6 @@ HCTV Public Access Channel
 Heartland
 Heartland Web
 HerSphere
-HGTV (United States)
 Hi-YAH!
 High Vision TV
 Hillsborough TV
@@ -748,7 +741,6 @@ Kern County TV
 Ketchup TV
 Kevin Hart's LOL! Network
 KFON TV
-KidOO
 Kids Movie Club
 KidsFlix
 KIIO-LD 10.1
@@ -787,7 +779,6 @@ Leominster TV Government
 Leominster TV Public
 Lex TV
 LGTV
-Lifetime
 Lifetime Movies
 LifevisionTV
 Lindell TV
@@ -914,6 +905,7 @@ Natick Education Channel
 Natick Government Channel
 Natick Public Access Channel
 National Geographic (United States)
+National Geographic Wild (United States)
 NBA TV
 NBC
 NBC Comedy Vault
@@ -1031,6 +1023,7 @@ PBC TV Channel 20
 PBR RidePass
 PBS
 PBS Antiques Roadshow
+PBS KCET
 PBS KETS
 PBS KHET
 PBS Kids
@@ -1285,12 +1278,11 @@ TBN Pacific
 TBN Ukraine
 TBS
 TBS West
-TCM
-TCM West
+TCM (United States)
+TCM (United States) West
 TCT
 TED
 Teen Mom
-TeenNick (United States)
 Tele Boston
 Tele Pam
 TeleMIX
@@ -1460,7 +1452,6 @@ Vevo Pop
 Vevo R&B
 Vevo Retro Rock
 Vevo True School Hip-Hop
-VH010
 VH1
 VH1 Queens of Reality
 VICE TV
@@ -1509,6 +1500,7 @@ WLMB
 WLNG Radio
 Women's Sports Network
 World Channel
+World Channel KOCE-TV
 World Channel WGTV
 World Harvest TV
 World Poker Tour

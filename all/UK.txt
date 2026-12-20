@@ -14,6 +14,7 @@ Al Hiwar TV
 Alb UK TV
 Anand TV (United Kingdom)
 Andromeda UK
+Animal Planet (United Kingdom)
 Anthony Bourdain: Parts Unknown
 ATN Bangla UK
 Auction Hunters (Germany) GB
@@ -22,13 +23,11 @@ Autentic Travel
 Avatar (Germany)
 BBC Alba
 BBC Four
-BBC Four/CBeebies
 BBC News Pashto
 BBC News UK
 BBC One
 BBC One East
 BBC One East Midlands
-BBC One London
 BBC One North East & Cumbria
 BBC One North West
 BBC One Northern Ireland
@@ -71,30 +70,33 @@ BBC Three
 BBC Two
 BBC Two Northern Ireland
 BBC Two Wales
-BBC UHD 4
 Beyond Belief: Fact or Fiction
 Blaze
+Boomerang (United Kingdom)
 Brit Asia TV
 BTL TV (Netherlands)
 Cagney & Lacey
 Canaf54 TV
+Cartoon Network (United Kingdom)
+Cartoonito (United Kingdom)
 CBBC
 CBeebies (United Kingdom)
 Channel 4 (United Kingdom)
 Channel S (United Kingdom)
 Clubbing TV UK
-Clubland TV (576i)
 CNBC UK
+Comedy Central (United Kingdom)
 CSI: Crime Scene Investigation
 DAZN Combat
 Deadly Women
 Deen TV
 Der TV
+Discovery Channel (United Kingdom)
+DMAX (United Kingdom)
 Dog the Bounty Hunter UK
 Dog Whisperer
 Duck Dynasty
 Dunya News UK
-Eman Channel
 English Club TV
 ENT Channel
 ENT Family
@@ -128,22 +130,22 @@ Horse & Country TV
 IBC Bakthi
 IBC Tamil
 Inside Crime
-Ion TV
-Iqra Bangla
-Iqra TV
 Iran International
 Islam Channel
+ITV1
+ITV2
+ITV3
+ITV4
 Judge Judy (Germany)
-Kalsan TV
 Kanal Jadid
 Kanshi TV
 KN Music TV
 KTO
 Latest TV
 LoveWorld UK
+LuaLua TV
 Magnavision TV
 Married with Children
-MBC
 McLeod's Daughters
 Miracle TV
 Moonbug Kids
@@ -160,12 +162,15 @@ MTA5 Africa
 MTA6 Asia
 MTA7 Asia
 MTA8 America
+MTV (United Kingdom)
 MUTV
 Mystery TV
 Mythbusters
 MyTime Movie Network (United Kingdom)
 NatureTime UK
 NBC News NOW
+New Media TV
+Nickelodeon (United Kingdom)
 Nolly Africa
 Noor TV (United Kingdom)
 Nosey UK
@@ -176,8 +181,8 @@ NTD TV English UK
 On The Case
 Panjab TV
 Paranormal State
+PBC
 PBS America
-Planet Fun
 Pluto TV Alien Invasion (Germany)
 Pluto TV American True Crime
 Pluto TV Animals GB
@@ -207,6 +212,7 @@ QVC Extra
 QVC Style (United Kingdom)
 Qwest TV Jazz & Beyond
 Red Bull TV UK
+Revelation TV
 RugbyPass TV
 S4C
 Sabrina The Teenage Witch
@@ -215,10 +221,9 @@ Sangat TV
 Sanskar UK
 Sensing Murder
 Sheffield Live TV
-Sky News Weather
+Sky Kids
 Sky Sports F1
-Sky Sports Football
-Sky Sports News (United Kingdom)
+Sky Sports News
 Sky Sports NFL
 So... Real UK
 Spark TV (United Kingdom)
@@ -240,16 +245,14 @@ The Nanny
 The Pet Collective UK
 Tiny Pop
 TJC
+Together TV
 Top Gear
 Totalmusic
 Totalmusic 2000s
 Totalmusic 80s
-Totalmusic Concerts
-Totalmusic Dance
 Trace UK
 Trailers UK
 True Crime
-TV Warehouse
 Undercover Boss Global
 Unsolved Mysteries UK
 Utsav Bharat
