@@ -10,6 +10,7 @@ Alba Carolina TV
 Aleph Business
 Aleph News
 Alfa Omega TV
+AMC Europe Romania (576i)
 Angelus TV
 Antena 1 (Romania)
 Antena 3 CNN
@@ -18,6 +19,7 @@ Antena 3 Constanta
 Antena 3 Suceava (576i)
 Antena International
 Antena Monden
+Antena Stars (576i)
 Antena Stars HD (1080i)
 AntenaPlay Events
 AntenaSport
@@ -32,7 +34,9 @@ AXN CEE Romania HD (1080i)
 AXN Spin (576i)
 AXN White (United States) (576i)
 B1 HD (1080i)
+Balcan Music TV (576i)
 Banat TV
+BBC Earth Romania (576i)
 BBC First Romania (576i)
 Beauty ON (576i)
 Bihor TV
@@ -43,12 +47,10 @@ Cartoonito CEE Romania (576i)
 Chefi la cutite
 Chefi.ro
 Chefi.ro HD (1080i)
-CineMaraton
+Christmas Magic
 Cinemaraton Plus (1080i)
 Cinemax (Czech Republic) Romania (576i)
-Cinemax 2 Central Europe
 Cinemax 2 Romania (576i)
-Cinemax Central Europe
 CineWow (576i)
 Columna TV
 Comedy Play (576i)
@@ -56,18 +58,17 @@ Credo TV
 Crime + Investigation (Romania)
 DeParinti.ro
 Digi 24
-Digi Animal World
-Digi Life
-Digi Sport 1
-Digi Sport 2 (1080i)
-Digi Sport 3 HD (1080i)
+Digi Sport 1 HD (1080i)
+Digi Sport 2 HD (1080i)
+Digi Sport 3 (576i)
 Digi Sport 4 (1080i)
-Digi World
+Discovery Channel (Romania) (576i)
 Disney Channel (Bulgaria) (576i)
 Disney Channel (Romania) (576i)
 Disney Junior (Romania) (576i)
-Diva (1080i)
+Diva SD (576i)
 Dotto TV
+Duck TV
 EMI TV (576i)
 Etno TV
 Euronews Romania
@@ -84,7 +85,6 @@ FILMBOX+ Hits Romania
 FILMBOX+ Love & Crime Romania
 FILMBOX+ One Romania
 Food Network (Romania) (576i)
-Food Network (Romania) HD (1080i)
 Gorj TV
 H!t Music Channel (576i)
 Happy Channel HD (1080i)
@@ -121,6 +121,7 @@ M9TV Romania (576i)
 Magic TV (Romania)
 mditv (576i)
 MediCOOL TV
+Medika TV
 Metropola TV
 Minimax (Romania) (576i)
 Mireasa
@@ -140,7 +141,6 @@ Music Channel SD (576i)
 Nasul TV
 National 24 Plus
 National Geographic (Romania) (576i)
-National Geographic (Romania) HD (1080i)
 National Geographic Wild (Romania)
 National Geographic Wild (Romania) HD (1080i)
 National TV
@@ -156,15 +156,16 @@ Nova TV Brasov
 Observator News
 Orizont TV (576i)
 Party Mix
-Prima Comedy
 Prima News
 Prima Sport 1
 Prima Sport 2
 Prima Sport 3
 Prima Sport 4
+Prima Sport 5 HD (1080i)
 Prima TV (Romania)
+Prima TV (Romania) HD (1080i)
 Pro Arena
-Pro Cinema
+Pro Cinema (576i)
 PRO TV
 PRO TV International
 PROFI 24 TV
@@ -177,7 +178,6 @@ Radio Romania 3Net
 Radio Romania Antena Satelor
 Radio Romania Iasi
 Radio Romania Oltenia-Craiova
-Radio Romania Resita
 Radio Romania Targu Mures
 Radio ZU
 Rapsodia TV
@@ -194,7 +194,6 @@ RTN Chicago
 Salajeanul INFO
 Sangeorz TV
 Sens TV (576i)
-Shop On TV
 SkyShowtime 1
 SkyShowtime 2
 Slager TV
@@ -245,9 +244,11 @@ TVR Sport
 TVR Targu-Mures
 TVR Timisoara
 TVSat
-UTV (Romania) (576i)
-UTV (Romania) HD (1080i)
+UTV (Romania)
 Viasat Epic Drama Romania (576i)
+Viasat Explore (Romania) (576i)
+Viasat History (Romania) (576i)
 Viasat Kino (Romania) (576i)
+Viasat Nature (Romania) (576i)
 Warner TV (Romania) (576i)
 Zece TV

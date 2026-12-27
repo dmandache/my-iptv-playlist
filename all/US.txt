@@ -32,6 +32,7 @@
 90's Kids
 90s Kids TV 2
 90s Throwback
+A&E
 Aastha International
 ABC
 ABC KAAL
@@ -124,7 +125,6 @@ AKC TV Puppies
 Al Horreya TV
 Al-Fady TV
 Al-Mahdi TV
-Alabama Weather Network
 Aliento Vision
 Alkalema TV
 Alkarma TV Australia
@@ -212,6 +212,7 @@ Beach TV Florida & Alabama
 Beach TV Key West & Florida Keys
 Beach TV Myrtle Beach & The Grand Strand
 Beach TV Panama City
+beIN Sports USA
 beIN SPORTS XTRA
 beIN SPORTS XTRA en Espanol
 BEK News
@@ -220,6 +221,7 @@ Bellator MMA
 Berks Community TV
 Best of BATV Channel
 Best of Dr Phil
+BET (United States)
 BET Cinema
 BET Classics Pluto TV
 BET Comedy Movies
@@ -262,7 +264,7 @@ Bounce XL
 BPTV
 BPX TV Radio
 Brat TV
-Bravo
+Bravo (United States)
 Brevard Government Access TV
 BritBox Mysteries
 BTL TV (Netherlands)
@@ -322,6 +324,7 @@ CBS News Pittsburgh
 CBS News Sacramento
 CBS Sports Golazo Network
 CBS Sports HQ
+CBS Sports Network USA
 CBS WANF
 CBS WCBI-TV
 CBS WDBJ
@@ -481,13 +484,14 @@ Didgah TV
 Discovery Channel (United States)
 Discovery Science (United States)
 Discovery Turbo (United States)
+Disney Channel (United States)
 Disney Junior (United States)
+Disney XD (United States)
 District of Columbia Network
 Diya TV
 DKN
 Doctor Who Classic
 Documentary+
-Docurama
 Dog the Bounty Hunter
 Don't Tell The Bride
 Dove Channel
@@ -498,7 +502,6 @@ Duck Hunting TV
 Dungeon TV
 Dynasty
 E! East
-E! Keeping Up
 Ebony TV by Lionsgate
 EBS Cinema
 EBS Musika
@@ -526,6 +529,7 @@ FailArmy
 Fairground AI Creator TV
 Faith TV
 Family Ties
+FanDuel TV
 Farscape
 Fashion Finds
 Fast TV
@@ -551,55 +555,58 @@ FNX KVCR-DT
 Food Network (United States)
 Forensic Files
 Forever Kids
+Fox (United States)
+Fox (United States) KBSI
+Fox (United States) KCPQ
+Fox (United States) KDFW
+Fox (United States) KMSP-TV
+Fox (United States) KRIV
+Fox (United States) KSAZ-TV
+Fox (United States) KSTU
+Fox (United States) KTBC
+Fox (United States) KTTV
+Fox (United States) KVVU-TV
+Fox (United States) WAGA-TV
+Fox (United States) WALA-TV
+Fox (United States) WBRC
+Fox (United States) WDRB
+Fox (United States) West
+Fox (United States) WFTX-TV
+Fox (United States) WFXT
+Fox (United States) WHBQ-TV
+Fox (United States) WHNS
+Fox (United States) WITI
+Fox (United States) WJBK
+Fox (United States) WNYW
+Fox (United States) WTTG
+Fox (United States) WTVT
+Fox (United States) WTXF-TV
+Fox (United States) WVUE-DT
+Fox (United States) WXIX-TV
+Fox (United States) WXMI
+Fox (United States) WXXV-TV
 Fox Business Network
 Fox Deportes
-Fox KBSI
-Fox KCPQ
-Fox KDFW
-Fox KMSP-TV
-Fox KRIV
-Fox KSAZ-TV
-Fox KSTU
-Fox KTBC
-Fox KTTV
-Fox KVVU-TV
 Fox News Channel
+Fox News International
 Fox News Radio
 Fox Soul
 Fox Sports 1
-Fox WAGA-TV
-Fox WALA-TV
-Fox WBRC
-Fox WDRB
+Fox Sports 2
 Fox Weather
 Fox Weather KTVU
 Fox Weather WFLD
 Fox Weather WOFL
-Fox West
-Fox WFTX-TV
-Fox WFXT
-Fox WHBQ-TV
-Fox WHNS
-Fox WITI
-Fox WJBK
-Fox WNYW
-Fox WTTG
-Fox WTVT
-Fox WTXF-TV
-Fox WVUE-DT
-Fox WXIX-TV
-Fox WXMI
-Fox WXXV-TV
 Free Speech TV
 Free Stuff
-Freebie TV
-Freeform
+Freeform West
 FrightFlix
 FTF Sports
 Fubo Sports Network
 Fun Roads
 Funny AF
 Fuse
+FX (United States)
 FXX
 FYI
 G10TV
@@ -627,6 +634,7 @@ Global Buddhist Network
 Global Fashion Channel
 GlobalWorldTV
 GMTV
+GOD TV USA
 God's Learning Channel KPCB-DT
 Golazo Network
 Golf Channel (United States)
@@ -643,6 +651,7 @@ Grit Xtra
 Grjngo Western Movies
 Guangdong TV America
 Gunsmoke
+Hallmark Channel
 Hallmark Movies & More
 Hallmark Mystery
 Happy Days
@@ -653,6 +662,7 @@ Harvest USA
 Hasbro Legends
 HauntTV
 HBCU-GO Sports
+HBO Comedy
 HBTV
 HCTV Educational Access Channel
 HCTV Government Channel
@@ -738,7 +748,6 @@ KCAT
 Kentucky Educational Television WKMJ-TV
 Kentucky Educational Television WKPC-TV
 Kern County TV
-Ketchup TV
 Kevin Hart's LOL! Network
 KFON TV
 Kids Movie Club
@@ -779,6 +788,7 @@ Leominster TV Government
 Leominster TV Public
 Lex TV
 LGTV
+Lifetime
 Lifetime Movies
 LifevisionTV
 Lindell TV
@@ -847,6 +857,7 @@ Mega Extreno
 Mega TV (United States) WSBS-TV
 Merit Street
 Metaleitor TV
+MeTV
 MeTV Toons
 Midnight Pulp
 Midpen Media Center Channel 26
@@ -861,6 +872,7 @@ Mission Impossible
 Mission TV
 Misterios sin resolver
 MLB
+MLB Network
 MMA TV
 MNT KCTV
 MNT KPTV
@@ -919,6 +931,8 @@ NBC KTVH-DT
 NBC KXAS-TV
 NBC LX Home
 NBC News NOW
+NBC Sports Boston
+NBC Sports California Plus
 NBC Sports NOW
 NBC WBTS-CD
 NBC West
@@ -941,6 +955,7 @@ NCM Educational & Kids Channel
 NCM Government & Politics Channel
 NCM Main Channel
 NCTV79
+NESN
 NEW K-POP
 NEW K.MOVIES
 News of the World Arabic
@@ -965,6 +980,8 @@ Newsmax Spanish
 Newsmax TV
 Newsy
 NFL Channel
+NFL Network
+NFL RedZone
 NHL Network
 NHRA TV
 Nick Jr. (United States)
@@ -1006,6 +1023,7 @@ Outside TV
 Overcomers TV
 Overtime
 OWN
+Oxygen True Crime
 Pac-12 Insider
 Pacific Island Network
 Palm Beaches TV
@@ -1057,7 +1075,7 @@ PHXTV
 Pickleball TV
 PixL TV
 Placid
-Pleasant Programming
+Pleasant Programming – The Robot Meditation Channel
 Pluto TV Action
 Pluto TV Adventure
 Pluto TV Anime
@@ -1107,7 +1125,6 @@ pocket.watch
 Pocono Television Network
 PokerGo
 Pomona Internet Streaming Channel
-Popstar! TV
 Popular Science
 Portlandia
 Positiv TV
@@ -1156,7 +1173,6 @@ REV'N Action
 Revolt
 Revry
 Revry LatinX
-Revry News
 Revry Queer
 RFD-TV
 Ridiculousness
@@ -1209,7 +1225,9 @@ Shemaroo Bollywood
 Shin-chan
 Shop LC
 Shout! Factory TV
+Showtime 2
 Showtime Family Zone
+Showtime Showcase
 Sitcom Legends
 Sketchy AF
 Skwad Play
@@ -1240,22 +1258,26 @@ St Lucie Public Schools
 Stadium
 Star Action
 Star Channel International
+STAR RADIO SHOW TV
 Star Trek US
 Star Trek: Deep Space Nine
 Star Trek: The Next Generation
 Star Trek: Voyager
+Starz
 Starz Comedy
+Starz Edge
+Starz Encore
 Starz Encore Spanish
 Starz Kids & Family
 Starz West
 Stingray Greatest Holiday Hits
-Stockton Gov TV
 Stories by AMC
 Story Television KPVM-LD
 Story Television WCIU-TV
 Stryk TV
 SUMtv English
 SUMtv Latino
+Sundance TV
 Super Simple Songs
 Supernatural Drama
 Survivor
@@ -1286,7 +1308,6 @@ Teen Mom
 Tele Boston
 Tele Pam
 TeleMIX
-Telemundo Al Dia
 Telemundo Corpus Christi
 Telemundo Telenovelas Clasicas
 Temecula TV
@@ -1320,6 +1341,7 @@ The Judge Judy Channel
 The Loop
 The Love Boat
 The Monterey Channel
+The Movie Channel
 The Nest
 The New Detectives
 The Now Network
@@ -1345,13 +1367,13 @@ Three's Company
 Timeless TV
 Tin TV
 Tiny House Nation
+TLC (United States)
 TLN KQSL
 TLN Media Chicago
 TLN Media San Francisco
 TMZ
 TNT (United States)
 TNT (United States) West
-TNT International
 TODAY All Day
 Tom And Jerry
 Toon Time
@@ -1362,6 +1384,7 @@ Top Stories by Newsy
 Tosh.0
 Totally Turtles
 Tough Jobs
+Travel Channel (United States)
 Tribeca Channel
 True Crime Network
 True Crime Now
@@ -1418,9 +1441,11 @@ UCTV
 Unbeaten
 Uncion TV (United States)
 Unidentified
+UniMas Central
 UniMas KFTR-DT
 UniMas KUVN-DT
 UniMas Mountain
+UniMas West
 UniMas WFUT-DT
 UniMas WXTV-DT
 Universal Cinema
@@ -1452,6 +1477,7 @@ Vevo Pop
 Vevo R&B
 Vevo Retro Rock
 Vevo True School Hip-Hop
+VH010 Robot Music Television
 VH1
 VH1 Queens of Reality
 VICE TV
@@ -1511,6 +1537,7 @@ WSOC Now
 Wu Tang Collection
 WVCU-LP
 WVVH-CD 18.1
+WWE Network
 WWON-TV Channel 48
 XFC TV
 Xplore TV

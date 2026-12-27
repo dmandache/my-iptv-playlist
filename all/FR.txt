@@ -44,6 +44,7 @@ Canal+ Box Office
 Canal+ Docs
 Canal+ Foot
 Cannes Lerins TV
+Cartoon Network CEE France
 Chasse & Peche
 Cine 666 by Pluto TV
 Cine Action by Pluto TV
@@ -61,7 +62,6 @@ Cine Western by Pluto TV
 Cine+ Classic
 Cine+ Emotion
 Cine+ Frisson
-Clubbing TV France
 CNews
 CNEWS PRIME
 Comedy Central (France)
@@ -69,6 +69,7 @@ Crime District
 DBM TV
 Detective Conan France
 Discovery Channel (France)
+Disney Channel (France)
 Disney Jr. (France)
 Dossiers FBI
 Emotion L
@@ -122,7 +123,6 @@ MCM Top (France)
 MDL
 Melody
 Mezzo
-Mezzo Live
 MGG TV
 Monte Carlo Digital Television
 Moselle TV
@@ -130,7 +130,6 @@ Motorvision+
 Mr Bean Animated FR
 MTV (France)
 MTV CLASSICS
-Museum TV French
 MyZen TV
 NatureTime France
 Nickelodeon (France)
@@ -185,7 +184,7 @@ Sony One Favoris
 Sony One Hits Action
 Sony One Hits Comedie
 Sud1ere
-Syfy
+Syfy (France)
 T18
 TCM Cinema
 Tebeo TV (576i)
@@ -239,6 +238,7 @@ Vosges TV
 Voyages & Saveurs
 W9
 Walker Texas Ranger
+Warner TV (France)
 Y'a que la verite qui compte
 Zee One French
 zenith

@@ -21,6 +21,7 @@ Auction Hunters (Germany) GB
 Autentic History
 Autentic Travel
 Avatar (Germany)
+BabyTV
 BBC Alba
 BBC Four
 BBC News Pashto
@@ -80,7 +81,7 @@ Canaf54 TV
 Cartoon Network (United Kingdom)
 Cartoonito (United Kingdom)
 CBBC
-CBeebies (United Kingdom)
+CBeebies
 Channel 4 (United Kingdom)
 Channel S (United Kingdom)
 Clubbing TV UK
@@ -90,7 +91,6 @@ CSI: Crime Scene Investigation
 DAZN Combat
 Deadly Women
 Deen TV
-Der TV
 Discovery Channel (United Kingdom)
 DMAX (United Kingdom)
 Dog the Bounty Hunter UK
@@ -98,8 +98,6 @@ Dog Whisperer
 Duck Dynasty
 Dunya News UK
 English Club TV
-ENT Channel
-ENT Family
 Eurochannel
 Eurosport 1 UK
 Eurosport 2 UK
@@ -139,6 +137,7 @@ ITV4
 Judge Judy (Germany)
 Kanal Jadid
 Kanshi TV
+KICC TV
 KN Music TV
 KTO
 Latest TV
@@ -170,6 +169,8 @@ MyTime Movie Network (United Kingdom)
 NatureTime UK
 NBC News NOW
 New Media TV
+Nick Jr. (United Kingdom)
+Nick Jr. Too
 Nickelodeon (United Kingdom)
 Nolly Africa
 Noor TV (United Kingdom)
@@ -220,11 +221,6 @@ Safeer TV
 Sangat TV
 Sanskar UK
 Sensing Murder
-Sheffield Live TV
-Sky Kids
-Sky Sports F1
-Sky Sports News
-Sky Sports NFL
 So... Real UK
 Spark TV (United Kingdom)
 Star Bharat
@@ -247,9 +243,6 @@ Tiny Pop
 TJC
 Together TV
 Top Gear
-Totalmusic
-Totalmusic 2000s
-Totalmusic 80s
 Trace UK
 Trailers UK
 True Crime

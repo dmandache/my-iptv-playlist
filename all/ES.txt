@@ -37,7 +37,9 @@ Ahora TV Tenerife
 Alacanti TV
 Alcarria TV
 Almeria 24h TV
+AMC Break
 AMC Europe Spain
+AMC Living
 Ana y los 7
 Angel TV Spanish
 Anime Vision
@@ -51,10 +53,12 @@ Atreseries Internacional (1080i)
 AXN (Spain)
 AXN White (United States) (576i)
 Az Corazon
+BabyTV Spain
 Bailen TV
 BBC Drama
 BCN Gospel TV
 BDN Badalona
+Be Mad
 Beteve
 Betis TV
 Bob Esponja
@@ -64,9 +68,9 @@ Bon Dia TV
 BTL TV (Netherlands)
 BurrianaTeVe
 Cadena Elite Granada
+Calle 13 Universal
 Canal 10 Emporda
 Canal 2000
-Canal 25 TV Barbastro
 Canal 3 TV Biar
 Canal 33 Madrid
 Canal 4 Catalunya
@@ -105,15 +109,20 @@ Congreso de los Diputados 2
 Congreso de los Diputados 3
 Congreso de los Diputados 4
 Congreso de los Diputados 5
-Corts Valencianes
 Costa Noroeste TV Sanlucar de Barrameda
 Crimen & Historia
+Cuatro
 Curro Jimenez
+DAZN 1 Spain
+DAZN 3 Spain
+DAZN F1
 Dejate de Historias TV
 Detective Conan
 Diez TV Las Villas
 Diez TV Ubeda
 Distrito TV
+Divinity
+DKISS
 DMAX (Spain)
 Durangaldeko Telebista
 El 33
@@ -128,6 +137,7 @@ Elche 7 TV
 Empenos a lo bestia
 Emporda TV
 En el punto de mira
+Energy (Spain)
 Esport3
 Esport3 Originals
 Este Canal TV
@@ -165,6 +175,7 @@ La 2 Catalunya
 La 8 Mediterraneo
 La Rosa de Guadalupe
 La Septima
+La Sexta
 Lancelot TV Lanzarote
 LiraTV
 Lleida Televisio
@@ -177,6 +188,7 @@ M95 Television Marbella
 Maestrat TV
 Mataro Televisio
 Medium (Germany)
+Mega (Spain)
 Mijas 3.40TV
 Mirame TV
 MIXIA TV
@@ -190,8 +202,10 @@ Music TV Granada
 MyTime Movie Network (Spain)
 NatureTime ES
 Negocios TV
+Neox
 Nickelodeon (Spain)
 Nortevision
+Nova (Spain)
 OcioNews TV
 Oizmendi Telebista
 Olympic Channel
@@ -254,11 +268,14 @@ RTVC Cardedeu
 Sal Television Cadiz
 SensaCine TV x Pluto
 Sol Musica
+Somos
 South Park Version Original
 SpektraTV
 Squirrel
 Squirrel 2
+Star Channel (Spain)
 SX3
+Syfy (Spain)
 Tac12 Camp de Tarragona
 Taroteame
 TBN Espana
@@ -268,6 +285,7 @@ Tele 7 Bizkaia
 Tele Elx
 Tele Safor
 TeleBilbao
+Telecinco (Spain)
 Teledeporte
 Teleganes
 Telemadrid
@@ -316,11 +334,14 @@ Univers TV
 Urola Telebista
 Vaya semanita
 Ventdelnord TV
+VinTV
 Vinx TV
 Vision 6 TV
 VOTV Valles Oriental
+Warner TV (Spain)
 WaterBear
 Xaloa Telebista
 XPTV US
 XPTV1
 XPTV2
+XTRM
